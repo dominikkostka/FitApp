@@ -1,0 +1,5831 @@
+{
+  "meta": {
+    "name": "FitApp - baza przepisów",
+    "version": "1.2",
+    "created": "2026-12-23",
+    "language": "pl",
+    "conventions": {
+      "nutritionPerServing": "Kaloryczność i makro dla 1 posiłku (1 porcji zjadanej w planie, ze wszystkimi komponentami) - NIE dla całego dnia. E=kcal, B=białko, T=tłuszcz, W=węglowodany, F=błonnik. Źródło: jadłospisy dietetyka (tabele IŻŻ 2017).",
+      "componentScope": "batch = ilości na cały garnek (servingsInBatch porcji); portion = ilości na 1 porcję.",
+      "grams": "Masa przed obróbką termiczną, część jadalna (np. banan bez skórki, suchy ryż, surowe ziemniaki).",
+      "scaling": "Mnożnik = docelowe kcal / nutritionPerServing.kcal; mnożysz grams i amount wszystkich składników."
+    },
+    "counts": {
+      "recipes": 50,
+      "products": 133,
+      "bySource": {
+        "Jadłospis Dominika": 19,
+        "Szejki Dominika": 4,
+        "Jadłospis Michaliny": 27
+      }
+    }
+  },
+  "recipes": [
+    {
+      "id": "D01",
+      "name": "Owsianka budyniowa z owocami (jagody, jabłko)",
+      "sourcePlan": "Jadłospis Dominika",
+      "mealSlots": [
+        "Śniadanie"
+      ],
+      "servingsInBatch": 1,
+      "servingsEatenInPlan": 1,
+      "nutritionPerServing": {
+        "kcal": 792,
+        "protein_g": 30,
+        "fat_g": 23,
+        "carbs_g": 123,
+        "fiber_g": 14
+      },
+      "components": [
+        {
+          "name": "Owsianka",
+          "scope": "portion",
+          "ingredients": [
+            {
+              "product": "Mleko UHT, 1,5% tłuszczu",
+              "amount": 1.4,
+              "unit": "Szklanka",
+              "grams": 350
+            },
+            {
+              "product": "Płatki owsiane",
+              "amount": 6,
+              "unit": "Łyżka",
+              "grams": 60
+            },
+            {
+              "product": "Budyń w proszku",
+              "amount": 2.5,
+              "unit": "Łyżka",
+              "grams": 20
+            },
+            {
+              "product": "Migdały w płatkach",
+              "amount": 3,
+              "unit": "Łyżka",
+              "grams": 18
+            },
+            {
+              "product": "Odżywka białkowa (WPC)",
+              "amount": 0.3,
+              "unit": "Miarka",
+              "grams": 10
+            },
+            {
+              "product": "Czarne jagody, mrożone",
+              "amount": 10,
+              "unit": "Łyżka",
+              "grams": 200
+            },
+            {
+              "product": "Jabłko",
+              "amount": 1,
+              "unit": "Sztuka",
+              "grams": 150
+            }
+          ]
+        }
+      ],
+      "steps": [
+        "Z mleka odlać małą ilość (ok. 1/4 szklanki), resztę użyć do ugotowania płatków.",
+        "Budyń rozmieszać w pozostawionym mleku (budyń wybrać bez cukru, w jego miejsce dodać słodzik wedle preferencji).",
+        "Do gotujących się płatków (powinny być rzadkie, w razie potrzeby dolać wody) wlać rozrobiony budyń i dokładnie wymieszać. Dodać odżywkę i wymieszać.",
+        "Podać z owocami i orzechami."
+      ],
+      "suggestedSpices": [
+        "słodzik",
+        "cynamon",
+        "kakao"
+      ],
+      "tips": []
+    },
+    {
+      "id": "D02",
+      "name": "Owsianka budyniowa z owocami (brzoskwinia, śliwki)",
+      "sourcePlan": "Jadłospis Dominika",
+      "mealSlots": [
+        "Śniadanie"
+      ],
+      "servingsInBatch": 1,
+      "servingsEatenInPlan": 1,
+      "nutritionPerServing": {
+        "kcal": 754,
+        "protein_g": 30,
+        "fat_g": 22,
+        "carbs_g": 114,
+        "fiber_g": 10
+      },
+      "components": [
+        {
+          "name": "Owsianka",
+          "scope": "portion",
+          "ingredients": [
+            {
+              "product": "Mleko UHT, 1,5% tłuszczu",
+              "amount": 1.4,
+              "unit": "Szklanka",
+              "grams": 350
+            },
+            {
+              "product": "Płatki owsiane",
+              "amount": 6,
+              "unit": "Łyżka",
+              "grams": 60
+            },
+            {
+              "product": "Budyń w proszku",
+              "amount": 2.5,
+              "unit": "Łyżka",
+              "grams": 20
+            },
+            {
+              "product": "Migdały w płatkach",
+              "amount": 3,
+              "unit": "Łyżka",
+              "grams": 18
+            },
+            {
+              "product": "Odżywka białkowa (WPC)",
+              "amount": 0.3,
+              "unit": "Miarka",
+              "grams": 10
+            },
+            {
+              "product": "Brzoskwinia",
+              "amount": 2,
+              "unit": "Sztuka",
+              "grams": 200
+            },
+            {
+              "product": "Śliwki",
+              "amount": 1,
+              "unit": "Garść",
+              "grams": 80
+            }
+          ]
+        }
+      ],
+      "steps": [
+        "Z mleka odlać małą ilość (ok. 1/4 szklanki), resztę użyć do ugotowania płatków.",
+        "Budyń rozmieszać w pozostawionym mleku (budyń wybrać bez cukru, w jego miejsce dodać słodzik wedle preferencji).",
+        "Do gotujących się płatków (powinny być rzadkie, w razie potrzeby dolać wody) wlać rozrobiony budyń i dokładnie wymieszać. Dodać odżywkę i wymieszać.",
+        "Podać z owocami i orzechami."
+      ],
+      "suggestedSpices": [
+        "słodzik",
+        "cynamon",
+        "kakao"
+      ],
+      "tips": []
+    },
+    {
+      "id": "D03",
+      "name": "Owsianka budyniowa z owocami (maliny, nektarynka)",
+      "sourcePlan": "Jadłospis Dominika",
+      "mealSlots": [
+        "Śniadanie"
+      ],
+      "servingsInBatch": 1,
+      "servingsEatenInPlan": 1,
+      "nutritionPerServing": {
+        "kcal": 751,
+        "protein_g": 31,
+        "fat_g": 22,
+        "carbs_g": 116,
+        "fiber_g": 20
+      },
+      "components": [
+        {
+          "name": "Owsianka",
+          "scope": "portion",
+          "ingredients": [
+            {
+              "product": "Mleko UHT, 1,5% tłuszczu",
+              "amount": 1.4,
+              "unit": "Szklanka",
+              "grams": 350
+            },
+            {
+              "product": "Płatki owsiane",
+              "amount": 6,
+              "unit": "Łyżka",
+              "grams": 60
+            },
+            {
+              "product": "Budyń w proszku",
+              "amount": 2.5,
+              "unit": "Łyżka",
+              "grams": 20
+            },
+            {
+              "product": "Migdały w płatkach",
+              "amount": 3,
+              "unit": "Łyżka",
+              "grams": 18
+            },
+            {
+              "product": "Odżywka białkowa (WPC)",
+              "amount": 0.3,
+              "unit": "Miarka",
+              "grams": 10
+            },
+            {
+              "product": "Maliny, mrożone",
+              "amount": 10,
+              "unit": "Łyżka",
+              "grams": 200
+            },
+            {
+              "product": "Nektarynka",
+              "amount": 1,
+              "unit": "Sztuka",
+              "grams": 100
+            }
+          ]
+        }
+      ],
+      "steps": [
+        "Z mleka odlać małą ilość (ok. 1/4 szklanki), resztę użyć do ugotowania płatków.",
+        "Budyń rozmieszać w pozostawionym mleku (budyń wybrać bez cukru, w jego miejsce dodać słodzik wedle preferencji).",
+        "Do gotujących się płatków (powinny być rzadkie, w razie potrzeby dolać wody) wlać rozrobiony budyń i dokładnie wymieszać. Dodać odżywkę i wymieszać.",
+        "Podać z owocami i orzechami."
+      ],
+      "suggestedSpices": [
+        "słodzik",
+        "cynamon",
+        "kakao"
+      ],
+      "tips": []
+    },
+    {
+      "id": "D04",
+      "name": "Owsianka a'la Grzesiek toffi z owocami",
+      "sourcePlan": "Jadłospis Dominika",
+      "mealSlots": [
+        "Śniadanie"
+      ],
+      "servingsInBatch": 1,
+      "servingsEatenInPlan": 1,
+      "nutritionPerServing": {
+        "kcal": 798,
+        "protein_g": 40,
+        "fat_g": 22,
+        "carbs_g": 113,
+        "fiber_g": 6.6
+      },
+      "components": [
+        {
+          "name": "Owsianka",
+          "scope": "portion",
+          "ingredients": [
+            {
+              "product": "Płatki owsiane",
+              "amount": 6,
+              "unit": "Łyżka",
+              "grams": 60
+            },
+            {
+              "product": "Budyń w proszku",
+              "amount": 3,
+              "unit": "Łyżeczka",
+              "grams": 12
+            },
+            {
+              "product": "Pudding proteinowy (Go Active) - Biedronka",
+              "amount": 1,
+              "unit": "Opakowanie",
+              "grams": 200
+            },
+            {
+              "product": "Czekolada gorzka",
+              "amount": 2,
+              "unit": "Kostka",
+              "grams": 12
+            },
+            {
+              "product": "Mleko UHT, 1,5% tłuszczu",
+              "amount": 1,
+              "unit": "Szklanka",
+              "grams": 250
+            },
+            {
+              "product": "Banan",
+              "amount": 1,
+              "unit": "Sztuka",
+              "grams": 120
+            },
+            {
+              "product": "Migdały w płatkach",
+              "amount": 2,
+              "unit": "Łyżka",
+              "grams": 12
+            }
+          ]
+        }
+      ],
+      "steps": [
+        "Do garnka wsypać płatki, budyń i słodzik według uznania. Wlać mleko i zagotować.",
+        "Zdjąć z kuchenki, dodać 2/3 puddingu (rekomendowany smak karmelowy) i wymieszać.",
+        "Przełożyć do słoiczka/kokilki.",
+        "Przygotować polewę: czekoladę z mlekiem roztopić w kąpieli wodnej lub mikrofalówce, dodać pozostały pudding i wymieszać.",
+        "Polewę wylać na wierzch owsianki i wstawić do lodówki na min. 1 h.",
+        "Spożyć z pozostałymi składnikami."
+      ],
+      "suggestedSpices": [
+        "słodzik",
+        "kakao",
+        "cynamon",
+        "aromat waniliowy"
+      ],
+      "tips": []
+    },
+    {
+      "id": "D05",
+      "name": "Omlet na słodko a'la naleśnik z serkiem wiejskim, masłem orzechowym i dżemem",
+      "sourcePlan": "Jadłospis Dominika",
+      "mealSlots": [
+        "Śniadanie"
+      ],
+      "servingsInBatch": 1,
+      "servingsEatenInPlan": 1,
+      "nutritionPerServing": {
+        "kcal": 799,
+        "protein_g": 40,
+        "fat_g": 31,
+        "carbs_g": 110,
+        "fiber_g": 9.2
+      },
+      "components": [
+        {
+          "name": "Omlet",
+          "scope": "portion",
+          "ingredients": [
+            {
+              "product": "Jaja kurze całe",
+              "amount": 1,
+              "unit": "Sztuka",
+              "grams": 56
+            },
+            {
+              "product": "Mąka pszenna, typ 1850",
+              "amount": 2.7,
+              "unit": "Łyżka",
+              "grams": 40
+            },
+            {
+              "product": "Mleko UHT, 1,5% tłuszczu",
+              "amount": 0.2,
+              "unit": "Szklanka",
+              "grams": 50
+            },
+            {
+              "product": "Proszek do pieczenia",
+              "amount": 0.3,
+              "unit": "Łyżeczka",
+              "grams": 1
+            },
+            {
+              "product": "Olej rzepakowy",
+              "amount": 1,
+              "unit": "Łyżka",
+              "grams": 10
+            },
+            {
+              "product": "Banan",
+              "amount": 1,
+              "unit": "Sztuka",
+              "grams": 120
+            },
+            {
+              "product": "Dżem 100% owoców (różne rodzaje)",
+              "amount": 4,
+              "unit": "Łyżka",
+              "grams": 80
+            },
+            {
+              "product": "Masło orzechowe",
+              "amount": 1,
+              "unit": "Łyżeczka",
+              "grams": 15
+            },
+            {
+              "product": "Serek wiejski light",
+              "amount": 1,
+              "unit": "Sztuka",
+              "grams": 200
+            }
+          ]
+        }
+      ],
+      "steps": [
+        "Jajko zblendować z mąką, mlekiem, proszkiem do pieczenia i słodzikiem.",
+        "Smażyć masę na tłuszczu z listy składników.",
+        "Podawać z dodatkami (serek, masło orzechowe, dżem, banan)."
+      ],
+      "suggestedSpices": [
+        "cynamon",
+        "kakao",
+        "słodzik"
+      ],
+      "tips": []
+    },
+    {
+      "id": "D06",
+      "name": "Owsianka a'la tiramisu z owocami i skyrem waniliowym",
+      "sourcePlan": "Jadłospis Dominika",
+      "mealSlots": [
+        "Śniadanie"
+      ],
+      "servingsInBatch": 1,
+      "servingsEatenInPlan": 1,
+      "nutritionPerServing": {
+        "kcal": 791,
+        "protein_g": 39,
+        "fat_g": 24,
+        "carbs_g": 109,
+        "fiber_g": 9.5
+      },
+      "components": [
+        {
+          "name": "Owsianka",
+          "scope": "portion",
+          "ingredients": [
+            {
+              "product": "Płatki owsiane",
+              "amount": 8,
+              "unit": "Łyżka",
+              "grams": 80
+            },
+            {
+              "product": "Mleko UHT, 1,5% tłuszczu",
+              "amount": 1,
+              "unit": "Szklanka",
+              "grams": 250
+            },
+            {
+              "product": "Kawa rozpuszczalna (proszek)",
+              "amount": 1,
+              "unit": "Łyżeczka",
+              "grams": 2
+            },
+            {
+              "product": "Skyr waniliowy",
+              "amount": 1,
+              "unit": "Sztuka",
+              "grams": 150
+            },
+            {
+              "product": "Kakao (proszek 11%)",
+              "amount": 0.5,
+              "unit": "Łyżka",
+              "grams": 5
+            },
+            {
+              "product": "Jabłko",
+              "amount": 1,
+              "unit": "Sztuka",
+              "grams": 150
+            },
+            {
+              "product": "Migdały w płatkach",
+              "amount": 4,
+              "unit": "Łyżka",
+              "grams": 24
+            }
+          ]
+        }
+      ],
+      "steps": [
+        "Płatki ugotować na mleku z dodatkiem kawy (można dolać wody według uznania).",
+        "Na wierzchu rozsmarować jogurt, posypać kakao, ułożyć pozostałe składniki."
+      ],
+      "suggestedSpices": [
+        "słodzik"
+      ],
+      "tips": [
+        "Owsiankę możesz przygotować w mikrofalówce - wystarczą 2-3 minuty."
+      ]
+    },
+    {
+      "id": "D07",
+      "name": "Szakszuka",
+      "sourcePlan": "Jadłospis Dominika",
+      "mealSlots": [
+        "Śniadanie"
+      ],
+      "servingsInBatch": 1,
+      "servingsEatenInPlan": 1,
+      "nutritionPerServing": {
+        "kcal": 753,
+        "protein_g": 37,
+        "fat_g": 29,
+        "carbs_g": 91,
+        "fiber_g": 17
+      },
+      "components": [
+        {
+          "name": "Szakszuka",
+          "scope": "portion",
+          "ingredients": [
+            {
+              "product": "Jaja kurze całe",
+              "amount": 3,
+              "unit": "Sztuka",
+              "grams": 168
+            },
+            {
+              "product": "Szczypiorek",
+              "amount": 2,
+              "unit": "Łyżeczka",
+              "grams": 10
+            },
+            {
+              "product": "Pomidory w puszce (krojone)",
+              "amount": 1,
+              "unit": "Opakowanie",
+              "grams": 400
+            },
+            {
+              "product": "Bułki grahamki",
+              "amount": 2,
+              "unit": "Sztuka",
+              "grams": 130
+            },
+            {
+              "product": "Olej rzepakowy",
+              "amount": 1,
+              "unit": "Łyżka",
+              "grams": 10
+            },
+            {
+              "product": "Cebula czerwona",
+              "amount": 0.5,
+              "unit": "Sztuka",
+              "grams": 50
+            }
+          ]
+        }
+      ],
+      "steps": [
+        "Cebulę pokroić w kostkę i podsmażyć na patelni. Doprawić pieprzem i kminem rzymskim.",
+        "Dodać pomidory. Wymieszać i odparować, aż masa pomidorowa zgęstnieje.",
+        "W masie pomidorowej zrobić wolne przestrzenie i wbić w nie jajka.",
+        "Przykryć pokrywką do momentu, aż jajka się zetną.",
+        "Przełożyć na talerz i posypać szczypiorkiem.",
+        "Podawać z pieczywem."
+      ],
+      "suggestedSpices": [
+        "sól",
+        "kmin rzymski",
+        "pieprz",
+        "papryka słodka",
+        "papryka wędzona",
+        "papryka chili",
+        "erytrol"
+      ],
+      "tips": []
+    },
+    {
+      "id": "D08",
+      "name": "Przekąska - jogurt, orzechy i owoce (borówki, banan, brzoskwinia)",
+      "sourcePlan": "Jadłospis Dominika",
+      "mealSlots": [
+        "Drugie śniadanie"
+      ],
+      "servingsInBatch": 1,
+      "servingsEatenInPlan": 1,
+      "nutritionPerServing": {
+        "kcal": 745,
+        "protein_g": 38,
+        "fat_g": 23,
+        "carbs_g": 107,
+        "fiber_g": 11
+      },
+      "components": [
+        {
+          "name": "Przekąska",
+          "scope": "portion",
+          "ingredients": [
+            {
+              "product": "Borówki amerykańskie",
+              "amount": 1,
+              "unit": "Opakowanie",
+              "grams": 125
+            },
+            {
+              "product": "Orzechy brazylijskie",
+              "amount": 8,
+              "unit": "Sztuka",
+              "grams": 32
+            },
+            {
+              "product": "Skyr waniliowy",
+              "amount": 2,
+              "unit": "Sztuka",
+              "grams": 300
+            },
+            {
+              "product": "Banan",
+              "amount": 1,
+              "unit": "Sztuka",
+              "grams": 120
+            },
+            {
+              "product": "Brzoskwinia",
+              "amount": 2,
+              "unit": "Sztuka",
+              "grams": 200
+            }
+          ]
+        }
+      ],
+      "steps": [
+        "Gotowe do spożycia - składniki zjeść razem."
+      ],
+      "suggestedSpices": [],
+      "tips": [],
+      "stepsNote": "Brak instrukcji w źródle - danie bez przygotowania."
+    },
+    {
+      "id": "D09",
+      "name": "Przekąska - jogurt, orzechy i owoce (borówki, kaki, serek wiejski)",
+      "sourcePlan": "Jadłospis Dominika",
+      "mealSlots": [
+        "Drugie śniadanie"
+      ],
+      "servingsInBatch": 1,
+      "servingsEatenInPlan": 1,
+      "nutritionPerServing": {
+        "kcal": 742,
+        "protein_g": 43,
+        "fat_g": 28,
+        "carbs_g": 81,
+        "fiber_g": 14
+      },
+      "components": [
+        {
+          "name": "Przekąska",
+          "scope": "portion",
+          "ingredients": [
+            {
+              "product": "Borówki amerykańskie",
+              "amount": 1,
+              "unit": "Opakowanie",
+              "grams": 125
+            },
+            {
+              "product": "Orzechy brazylijskie",
+              "amount": 8,
+              "unit": "Sztuka",
+              "grams": 32
+            },
+            {
+              "product": "Skyr waniliowy",
+              "amount": 1,
+              "unit": "Sztuka",
+              "grams": 150
+            },
+            {
+              "product": "Kaki (persymona)",
+              "amount": 1,
+              "unit": "Sztuka",
+              "grams": 250
+            },
+            {
+              "product": "Serek wiejski light",
+              "amount": 1,
+              "unit": "Sztuka",
+              "grams": 200
+            }
+          ]
+        }
+      ],
+      "steps": [
+        "Gotowe do spożycia - składniki zjeść razem."
+      ],
+      "suggestedSpices": [],
+      "tips": [],
+      "stepsNote": "Brak instrukcji w źródle - danie bez przygotowania."
+    },
+    {
+      "id": "D10",
+      "name": "Przekąska - szejk bananowo-jagodowy, baton proteinowy",
+      "sourcePlan": "Jadłospis Dominika",
+      "mealSlots": [
+        "Drugie śniadanie"
+      ],
+      "servingsInBatch": 1,
+      "servingsEatenInPlan": 1,
+      "nutritionPerServing": {
+        "kcal": 837,
+        "protein_g": 42,
+        "fat_g": 27,
+        "carbs_g": 114,
+        "fiber_g": 14
+      },
+      "components": [
+        {
+          "name": "Szejk + baton",
+          "scope": "portion",
+          "ingredients": [
+            {
+              "product": "Banan",
+              "amount": 2,
+              "unit": "Sztuka",
+              "grams": 240
+            },
+            {
+              "product": "Czarne jagody, mrożone",
+              "amount": 10,
+              "unit": "Łyżka",
+              "grams": 200
+            },
+            {
+              "product": "Baton protein 27%, Vitanella",
+              "amount": 1,
+              "unit": "Sztuka",
+              "grams": 49
+            },
+            {
+              "product": "Mleko UHT, 1,5% tłuszczu",
+              "amount": 1,
+              "unit": "Szklanka",
+              "grams": 250
+            },
+            {
+              "product": "Odżywka białkowa (WPC)",
+              "amount": 1,
+              "unit": "Miarka",
+              "grams": 35
+            }
+          ]
+        }
+      ],
+      "steps": [
+        "Zblenduj składniki (oprócz batona) do uzyskania satysfakcjonującej konsystencji - możesz dodawać wodę.",
+        "Wypij koktajl, zjedz batona."
+      ],
+      "suggestedSpices": [
+        "słodzik"
+      ],
+      "tips": []
+    },
+    {
+      "id": "D11",
+      "name": "Sałatka z halloumi i warzywami, owoce",
+      "sourcePlan": "Jadłospis Dominika",
+      "mealSlots": [
+        "Drugie śniadanie"
+      ],
+      "servingsInBatch": 1,
+      "servingsEatenInPlan": 1,
+      "nutritionPerServing": {
+        "kcal": 845,
+        "protein_g": 51,
+        "fat_g": 38,
+        "carbs_g": 79,
+        "fiber_g": 11
+      },
+      "components": [
+        {
+          "name": "Sałatka + dodatki",
+          "scope": "portion",
+          "ingredients": [
+            {
+              "product": "Ogórek zielony (długi)",
+              "amount": 0.5,
+              "unit": "Sztuka",
+              "grams": 90
+            },
+            {
+              "product": "Pomidory koktajlowe",
+              "amount": 1,
+              "unit": "Garść",
+              "grams": 100
+            },
+            {
+              "product": "Jabłko",
+              "amount": 1,
+              "unit": "Sztuka",
+              "grams": 150
+            },
+            {
+              "product": "Winogrona",
+              "amount": 3,
+              "unit": "Garść",
+              "grams": 210
+            },
+            {
+              "product": "Papryka czerwona",
+              "amount": 1,
+              "unit": "Sztuka",
+              "grams": 150
+            },
+            {
+              "product": "Ser halloumi",
+              "amount": 3,
+              "unit": "Plaster",
+              "grams": 120
+            },
+            {
+              "product": "Serek wiejski light",
+              "amount": 1,
+              "unit": "Opakowanie",
+              "grams": 200
+            }
+          ]
+        }
+      ],
+      "steps": [
+        "Warzywa pokroić.",
+        "Z warzyw i sera halloumi przygotować sałatkę.",
+        "Dodatkowo zjeść serek wiejski i owoce."
+      ],
+      "suggestedSpices": [
+        "szczypiorek",
+        "natka pietruszki"
+      ],
+      "tips": []
+    },
+    {
+      "id": "D12",
+      "name": "Przekąska - chrupki kukurydziane, owoce i orzechy",
+      "sourcePlan": "Jadłospis Dominika",
+      "mealSlots": [
+        "Drugie śniadanie"
+      ],
+      "servingsInBatch": 1,
+      "servingsEatenInPlan": 1,
+      "nutritionPerServing": {
+        "kcal": 841,
+        "protein_g": 11,
+        "fat_g": 36,
+        "carbs_g": 125,
+        "fiber_g": 10
+      },
+      "components": [
+        {
+          "name": "Przekąska",
+          "scope": "portion",
+          "ingredients": [
+            {
+              "product": "Flips chrupki kukurydziane o smaku Toffi",
+              "amount": 1,
+              "unit": "Opakowanie",
+              "grams": 70
+            },
+            {
+              "product": "Orzechy brazylijskie",
+              "amount": 8,
+              "unit": "Sztuka",
+              "grams": 32
+            },
+            {
+              "product": "Winogrona",
+              "amount": 4,
+              "unit": "Garść",
+              "grams": 280
+            },
+            {
+              "product": "Kiwi",
+              "amount": 2,
+              "unit": "Sztuka",
+              "grams": 150
+            }
+          ]
+        }
+      ],
+      "steps": [
+        "Gotowe do spożycia - składniki zjeść razem."
+      ],
+      "suggestedSpices": [],
+      "tips": [],
+      "stepsNote": "Brak instrukcji w źródle - danie bez przygotowania."
+    },
+    {
+      "id": "D13",
+      "name": "Burger z kurczakiem i serem mozzarella, owoce",
+      "sourcePlan": "Jadłospis Dominika",
+      "mealSlots": [
+        "Lunch"
+      ],
+      "servingsInBatch": 1,
+      "servingsEatenInPlan": 1,
+      "nutritionPerServing": {
+        "kcal": 814,
+        "protein_g": 66,
+        "fat_g": 23,
+        "carbs_g": 91,
+        "fiber_g": 14
+      },
+      "components": [
+        {
+          "name": "Burger + dodatki",
+          "scope": "portion",
+          "ingredients": [
+            {
+              "product": "Mięso z piersi kurczaka, bez skóry",
+              "amount": 2,
+              "unit": "Kawałek",
+              "grams": 200
+            },
+            {
+              "product": "Mozzarella light",
+              "amount": 0.5,
+              "unit": "Sztuka",
+              "grams": 60
+            },
+            {
+              "product": "Bułka pełnoziarnista",
+              "amount": 1,
+              "unit": "Sztuka",
+              "grams": 80
+            },
+            {
+              "product": "Olej rzepakowy",
+              "amount": 1,
+              "unit": "Łyżka",
+              "grams": 10
+            },
+            {
+              "product": "Pomidory koktajlowe",
+              "amount": 2,
+              "unit": "Garść",
+              "grams": 200
+            },
+            {
+              "product": "Papryka czerwona",
+              "amount": 0.5,
+              "unit": "Sztuka",
+              "grams": 75
+            },
+            {
+              "product": "Winogrona",
+              "amount": 3,
+              "unit": "Garść",
+              "grams": 210
+            },
+            {
+              "product": "Roszponka",
+              "amount": 1,
+              "unit": "Garść",
+              "grams": 25
+            }
+          ]
+        }
+      ],
+      "steps": [
+        "Kurczaka zamarynuj w ziołach, jakie lubisz.",
+        "Usmaż mięso na patelni na oleju.",
+        "Bułkę przekrój na pół i zgrilluj na patelni, aż będzie chrupiąca.",
+        "Do bułki włóż sałatę, mięso i ser. Dodatkowo zjedz warzywa.",
+        "Na deser zjedz owoce."
+      ],
+      "suggestedSpices": [],
+      "tips": []
+    },
+    {
+      "id": "D14",
+      "name": "Chilli con carne z indykiem (z pitą)",
+      "sourcePlan": "Jadłospis Dominika",
+      "mealSlots": [
+        "Lunch"
+      ],
+      "servingsInBatch": 2,
+      "servingsEatenInPlan": 1,
+      "nutritionPerServing": {
+        "kcal": 835,
+        "protein_g": 51,
+        "fat_g": 26,
+        "carbs_g": 98,
+        "fiber_g": 17
+      },
+      "components": [
+        {
+          "name": "Chilli con carne",
+          "scope": "batch",
+          "ingredients": [
+            {
+              "product": "Mięso mielone z indyka",
+              "amount": 3,
+              "unit": "Porcja",
+              "grams": 300
+            },
+            {
+              "product": "Fasola czerwona w zalewie (konserwowa)",
+              "amount": 1,
+              "unit": "Puszka",
+              "grams": 240
+            },
+            {
+              "product": "Kukurydza, konserwowa",
+              "amount": 1,
+              "unit": "Mała puszka",
+              "grams": 70
+            },
+            {
+              "product": "Cebula",
+              "amount": 1,
+              "unit": "Sztuka",
+              "grams": 100
+            },
+            {
+              "product": "Pomidory w puszce (krojone)",
+              "amount": 1,
+              "unit": "Puszka",
+              "grams": 400
+            },
+            {
+              "product": "Papryka czerwona",
+              "amount": 1,
+              "unit": "Sztuka",
+              "grams": 150
+            },
+            {
+              "product": "Papryka chili (mielona)",
+              "amount": 1,
+              "unit": "Szczypta",
+              "grams": 1
+            },
+            {
+              "product": "Papryka słodka (mielona)",
+              "amount": 2,
+              "unit": "Szczypta",
+              "grams": 2
+            },
+            {
+              "product": "Kolendra (świeża)",
+              "amount": 4,
+              "unit": "Łyżeczka",
+              "grams": 20
+            },
+            {
+              "product": "Olej rzepakowy",
+              "amount": 0.5,
+              "unit": "Łyżka",
+              "grams": 5
+            },
+            {
+              "product": "Pita",
+              "amount": 4,
+              "unit": "Sztuka",
+              "grams": 240
+            }
+          ]
+        }
+      ],
+      "steps": [
+        "Na rozgrzanej patelni na oleju podsmaż drobno posiekaną cebulę.",
+        "Dodaj mięso, a następnie pokrojoną w kostkę paprykę i smaż przez kilka minut.",
+        "Na patelnię wlej pomidory, dodaj fasolę oraz kukurydzę, zagotuj.",
+        "Dopraw danie solą, pieprzem, papryką słodką oraz chili.",
+        "Gotowe chilli con carne podaj z pitą i kolendrą."
+      ],
+      "suggestedSpices": [],
+      "tips": []
+    },
+    {
+      "id": "D15",
+      "name": "Ryż z kurczakiem a'la Butter Chicken",
+      "sourcePlan": "Jadłospis Dominika",
+      "mealSlots": [
+        "Lunch",
+        "Obiadokolacja"
+      ],
+      "servingsInBatch": 2,
+      "servingsEatenInPlan": 1,
+      "nutritionPerServing": {
+        "kcal": 739,
+        "protein_g": 43,
+        "fat_g": 25,
+        "carbs_g": 97,
+        "fiber_g": 8.6
+      },
+      "components": [
+        {
+          "name": "Butter Chicken",
+          "scope": "batch",
+          "ingredients": [
+            {
+              "product": "Mięso z piersi kurczaka, bez skóry",
+              "amount": 2.5,
+              "unit": "Kawałek",
+              "grams": 250
+            },
+            {
+              "product": "Papryka czerwona",
+              "amount": 1,
+              "unit": "Sztuka",
+              "grams": 150
+            },
+            {
+              "product": "Cebula",
+              "amount": 1,
+              "unit": "Sztuka",
+              "grams": 100
+            },
+            {
+              "product": "Czosnek",
+              "amount": 1,
+              "unit": "Ząbek",
+              "grams": 5
+            },
+            {
+              "product": "Masło orzechowe",
+              "amount": 3,
+              "unit": "Łyżeczka",
+              "grams": 45
+            },
+            {
+              "product": "Passata pomidorowa (przecier)",
+              "amount": 4,
+              "unit": "Porcja",
+              "grams": 400
+            },
+            {
+              "product": "Cytryna",
+              "amount": 0.5,
+              "unit": "Sztuka",
+              "grams": 40
+            },
+            {
+              "product": "Ryż basmati",
+              "amount": 10,
+              "unit": "Łyżka",
+              "grams": 150
+            },
+            {
+              "product": "Olej rzepakowy",
+              "amount": 2,
+              "unit": "Łyżka",
+              "grams": 20
+            }
+          ]
+        }
+      ],
+      "steps": [
+        "Mięso i warzywa pokroić.",
+        "Na tłuszczu podsmażyć warzywa, po chwili dodać mięso. Całość można podlewać odrobiną wody.",
+        "W międzyczasie osobno wymieszać masło orzechowe, passatę, sok z cytryny i przyprawy.",
+        "Dodać na patelnię, podlać odrobiną wody i chwilę dusić.",
+        "Podać z ugotowanym ryżem."
+      ],
+      "suggestedSpices": [
+        "papryka wędzona",
+        "curry",
+        "sok z cytryny",
+        "pieprz"
+      ],
+      "tips": []
+    },
+    {
+      "id": "D16",
+      "name": "Tortilla pełnoziarnista z kurczakiem i warzywami, serek wiejski",
+      "sourcePlan": "Jadłospis Dominika",
+      "mealSlots": [
+        "Lunch"
+      ],
+      "servingsInBatch": 1,
+      "servingsEatenInPlan": 1,
+      "nutritionPerServing": {
+        "kcal": 824,
+        "protein_g": 68,
+        "fat_g": 30,
+        "carbs_g": 71,
+        "fiber_g": 14
+      },
+      "components": [
+        {
+          "name": "Tortilla + serek",
+          "scope": "portion",
+          "ingredients": [
+            {
+              "product": "Mięso z piersi kurczaka, bez skóry",
+              "amount": 1.5,
+              "unit": "Kawałek",
+              "grams": 150
+            },
+            {
+              "product": "Tortilla pełnoziarnista",
+              "amount": 2,
+              "unit": "Sztuka",
+              "grams": 122
+            },
+            {
+              "product": "Czosnek",
+              "amount": 0.4,
+              "unit": "Ząbek",
+              "grams": 2
+            },
+            {
+              "product": "Roszponka",
+              "amount": 1,
+              "unit": "Garść",
+              "grams": 25
+            },
+            {
+              "product": "Ogórek zielony (długi)",
+              "amount": 0.5,
+              "unit": "Sztuka",
+              "grams": 90
+            },
+            {
+              "product": "Pomidor",
+              "amount": 1,
+              "unit": "Sztuka",
+              "grams": 140
+            },
+            {
+              "product": "Olej rzepakowy",
+              "amount": 1,
+              "unit": "Łyżka",
+              "grams": 10
+            },
+            {
+              "product": "Serek wiejski light",
+              "amount": 1,
+              "unit": "Sztuka",
+              "grams": 200
+            }
+          ]
+        }
+      ],
+      "steps": [
+        "Mięso doprawić dowolnie i usmażyć na tłuszczu.",
+        "W tortillę zawinąć usmażone mięso i warzywa.",
+        "Dodatkowo zjeść serek."
+      ],
+      "suggestedSpices": [
+        "pieprz",
+        "ostra papryka",
+        "kurkuma",
+        "oregano"
+      ],
+      "tips": []
+    },
+    {
+      "id": "D17",
+      "name": "Pizza na gotowym spodzie z sosem pomidorowym i mozzarellą",
+      "sourcePlan": "Jadłospis Dominika",
+      "mealSlots": [
+        "Obiadokolacja"
+      ],
+      "servingsInBatch": 1,
+      "servingsEatenInPlan": 1,
+      "nutritionPerServing": {
+        "kcal": 742,
+        "protein_g": 44,
+        "fat_g": 26,
+        "carbs_g": 83,
+        "fiber_g": 7.9
+      },
+      "components": [
+        {
+          "name": "Pizza",
+          "scope": "portion",
+          "ingredients": [
+            {
+              "product": "Spód do pizzy Gusto Bello (Biedronka)",
+              "amount": 0.5,
+              "unit": "Opakowanie",
+              "grams": 140
+            },
+            {
+              "product": "Passata pomidorowa (przecier)",
+              "amount": 1,
+              "unit": "Porcja",
+              "grams": 100
+            },
+            {
+              "product": "Mozzarella light",
+              "amount": 1,
+              "unit": "Sztuka",
+              "grams": 120
+            },
+            {
+              "product": "Ser, parmezan",
+              "amount": 4,
+              "unit": "Łyżeczka",
+              "grams": 16
+            },
+            {
+              "product": "Pomidory koktajlowe",
+              "amount": 5,
+              "unit": "Sztuka",
+              "grams": 100
+            },
+            {
+              "product": "Roszponka",
+              "amount": 1,
+              "unit": "Garść",
+              "grams": 25
+            }
+          ]
+        }
+      ],
+      "steps": [
+        "Ciasto rozłożyć na blaszce wyłożonej papierem do pieczenia.",
+        "Passatę doprawić ziołami, można dodać słodzik (passatę można odparować na patelni). Placek posmarować sosem.",
+        "Nałożyć pozostałe składniki i piec w piekarniku według instrukcji na opakowaniu."
+      ],
+      "suggestedSpices": [
+        "oregano",
+        "bazylia",
+        "pieprz",
+        "sól"
+      ],
+      "tips": []
+    },
+    {
+      "id": "D18",
+      "name": "Tacos z mięsem wieprzowym i warzywami, chipsy",
+      "sourcePlan": "Jadłospis Dominika",
+      "mealSlots": [
+        "Obiadokolacja"
+      ],
+      "servingsInBatch": 2,
+      "servingsEatenInPlan": 1,
+      "nutritionPerServing": {
+        "kcal": 741,
+        "protein_g": 29,
+        "fat_g": 36,
+        "carbs_g": 76,
+        "fiber_g": 4.6
+      },
+      "components": [
+        {
+          "name": "Tacos",
+          "scope": "batch",
+          "ingredients": [
+            {
+              "product": "Papryczka ostra (chili)",
+              "amount": 1,
+              "unit": "Sztuka",
+              "grams": 20
+            },
+            {
+              "product": "Taco (Taco Shells)",
+              "amount": 12,
+              "unit": "Sztuka",
+              "grams": 144
+            },
+            {
+              "product": "Kukurydza, konserwowa",
+              "amount": 1,
+              "unit": "Mała puszka",
+              "grams": 70
+            },
+            {
+              "product": "Pomidor",
+              "amount": 1,
+              "unit": "Sztuka",
+              "grams": 140
+            },
+            {
+              "product": "Cebula czerwona",
+              "amount": 0.5,
+              "unit": "Sztuka",
+              "grams": 50
+            },
+            {
+              "product": "Roszponka",
+              "amount": 2,
+              "unit": "Garść",
+              "grams": 50
+            },
+            {
+              "product": "Chude mięso mielone z szynki wieprzowej",
+              "amount": 0.4,
+              "unit": "Opakowanie",
+              "grams": 200
+            },
+            {
+              "product": "Olej rzepakowy",
+              "amount": 1,
+              "unit": "Łyżka",
+              "grams": 10
+            },
+            {
+              "product": "Chipsy Lay's paprykowe",
+              "amount": 0.5,
+              "unit": "Opakowanie",
+              "grams": 65
+            }
+          ]
+        }
+      ],
+      "steps": [
+        "Mięso doprawić i podsmażyć na oleju.",
+        "Tacos zjeść z mięsem, surowymi warzywami i kukurydzą.",
+        "Dodatkowo zjeść chipsy."
+      ],
+      "suggestedSpices": [
+        "sól",
+        "pieprz",
+        "papryka słodka",
+        "chili"
+      ],
+      "tips": []
+    },
+    {
+      "id": "D19",
+      "name": "Lasagne z mięsem w sosie pomidorowym",
+      "sourcePlan": "Jadłospis Dominika",
+      "mealSlots": [
+        "Obiadokolacja"
+      ],
+      "servingsInBatch": 2,
+      "servingsEatenInPlan": 1,
+      "nutritionPerServing": {
+        "kcal": 814,
+        "protein_g": 65,
+        "fat_g": 25,
+        "carbs_g": 78,
+        "fiber_g": 6.6
+      },
+      "components": [
+        {
+          "name": "Lasagne",
+          "scope": "batch",
+          "ingredients": [
+            {
+              "product": "Pomidory w puszce (krojone)",
+              "amount": 4,
+              "unit": "Porcja",
+              "grams": 400
+            },
+            {
+              "product": "Makaron lasagne",
+              "amount": 12,
+              "unit": "Płat",
+              "grams": 200
+            },
+            {
+              "product": "Mięso mielone z piersi kurczaka",
+              "amount": 3,
+              "unit": "Porcja",
+              "grams": 300
+            },
+            {
+              "product": "Olej rzepakowy",
+              "amount": 2,
+              "unit": "Łyżka",
+              "grams": 20
+            },
+            {
+              "product": "Ser, parmezan",
+              "amount": 4,
+              "unit": "Łyżka",
+              "grams": 32
+            },
+            {
+              "product": "Mozzarella light",
+              "amount": 1,
+              "unit": "Sztuka",
+              "grams": 120
+            }
+          ]
+        }
+      ],
+      "steps": [
+        "Przygotować sos: podsmażyć mięso na tłuszczu, dodać pomidory i gotować z ulubionymi przyprawami, aż sos zgęstnieje.",
+        "Zagotować duży garnek osolonej wody - zanurzać w niej na ok. 1 min płaty makaronu przed ułożeniem w naczyniu.",
+        "Na spód naczynia żaroodpornego wyłożyć nieco sosu, następnie warstwę makaronu.",
+        "Nakładać sos mięsny i przekładać kolejne warstwy makaronu i farszu.",
+        "Na ostatnią warstwę makaronu nałożyć resztę sosu i zetrzeć na wierzch ser.",
+        "Piec ok. 30 min w 180°C (pod koniec można włączyć termoobieg, aby przypiec ser)."
+      ],
+      "suggestedSpices": [
+        "pieprz",
+        "zioła prowansalskie",
+        "gałka muszkatołowa",
+        "bazylia",
+        "oregano"
+      ],
+      "tips": []
+    },
+    {
+      "id": "S01",
+      "name": "Szejk - smoothie brzoskwinia, banan, masło orzechowe",
+      "sourcePlan": "Szejki Dominika",
+      "mealSlots": [
+        "Szejk"
+      ],
+      "servingsInBatch": 1,
+      "servingsEatenInPlan": 1,
+      "nutritionPerServing": {
+        "kcal": 810,
+        "protein_g": 39,
+        "fat_g": 26,
+        "carbs_g": 113,
+        "fiber_g": 12
+      },
+      "components": [
+        {
+          "name": "Szejk",
+          "scope": "portion",
+          "ingredients": [
+            {
+              "product": "Masło orzechowe",
+              "amount": 2,
+              "unit": "Łyżeczka",
+              "grams": 30
+            },
+            {
+              "product": "Banan",
+              "amount": 2,
+              "unit": "Sztuka",
+              "grams": 240
+            },
+            {
+              "product": "Brzoskwinia",
+              "amount": 2,
+              "unit": "Sztuka",
+              "grams": 170
+            },
+            {
+              "product": "Skyr pitny naturalny",
+              "amount": 1,
+              "unit": "Opakowanie",
+              "grams": 330
+            },
+            {
+              "product": "Płatki owsiane",
+              "amount": 2,
+              "unit": "Łyżka",
+              "grams": 20
+            },
+            {
+              "product": "Siemię lniane",
+              "amount": 0.5,
+              "unit": "Łyżka",
+              "grams": 5
+            }
+          ]
+        }
+      ],
+      "steps": [
+        "Wszystkie składniki razem zblendować, w razie potrzeby dodać wody."
+      ],
+      "suggestedSpices": [
+        "słodzik",
+        "cynamon"
+      ],
+      "tips": []
+    },
+    {
+      "id": "S02",
+      "name": "Szejk z mlekiem czekoladowo-wiśniowy",
+      "sourcePlan": "Szejki Dominika",
+      "mealSlots": [
+        "Szejk"
+      ],
+      "servingsInBatch": 1,
+      "servingsEatenInPlan": 1,
+      "nutritionPerServing": {
+        "kcal": 803,
+        "protein_g": 49,
+        "fat_g": 26,
+        "carbs_g": 99,
+        "fiber_g": 9.3
+      },
+      "components": [
+        {
+          "name": "Szejk",
+          "scope": "portion",
+          "ingredients": [
+            {
+              "product": "Mleko UHT, 1,5% tłuszczu",
+              "amount": 1.4,
+              "unit": "Szklanka",
+              "grams": 350
+            },
+            {
+              "product": "Banan",
+              "amount": 1,
+              "unit": "Sztuka",
+              "grams": 120
+            },
+            {
+              "product": "Wiśnie bez pestek, mrożone",
+              "amount": 1.5,
+              "unit": "Szklanka",
+              "grams": 150
+            },
+            {
+              "product": "Odżywka białkowa (WPC)",
+              "amount": 1,
+              "unit": "Miarka",
+              "grams": 30
+            },
+            {
+              "product": "Kakao (proszek 11%)",
+              "amount": 1,
+              "unit": "Łyżka",
+              "grams": 10
+            },
+            {
+              "product": "Płatki owsiane",
+              "amount": 2,
+              "unit": "Łyżka",
+              "grams": 20
+            },
+            {
+              "product": "Masło orzechowe",
+              "amount": 2,
+              "unit": "Łyżeczka",
+              "grams": 30
+            },
+            {
+              "product": "Daktyle, suszone",
+              "amount": 2,
+              "unit": "Sztuka",
+              "grams": 10
+            }
+          ]
+        }
+      ],
+      "steps": [
+        "Wszystkie składniki razem zblendować."
+      ],
+      "suggestedSpices": [
+        "słodzik",
+        "cynamon"
+      ],
+      "tips": []
+    },
+    {
+      "id": "S03",
+      "name": "Szejk a'la pina colada",
+      "sourcePlan": "Szejki Dominika",
+      "mealSlots": [
+        "Szejk"
+      ],
+      "servingsInBatch": 1,
+      "servingsEatenInPlan": 1,
+      "nutritionPerServing": {
+        "kcal": 796,
+        "protein_g": 35,
+        "fat_g": 27,
+        "carbs_g": 107,
+        "fiber_g": 4.7
+      },
+      "components": [
+        {
+          "name": "Szejk",
+          "scope": "portion",
+          "ingredients": [
+            {
+              "product": "Odżywka białkowa (WPC)",
+              "amount": 1,
+              "unit": "Miarka",
+              "grams": 30
+            },
+            {
+              "product": "Banan",
+              "amount": 2,
+              "unit": "Sztuka",
+              "grams": 240
+            },
+            {
+              "product": "Mleczko kokosowe (12%)",
+              "amount": 7.5,
+              "unit": "Łyżka",
+              "grams": 150
+            },
+            {
+              "product": "Mleko UHT, 1,5% tłuszczu",
+              "amount": 0.8,
+              "unit": "Szklanka",
+              "grams": 200
+            },
+            {
+              "product": "Ananas, plastry w soku (Dole Tropical Gold)",
+              "amount": 1,
+              "unit": "Opakowanie",
+              "grams": 227
+            },
+            {
+              "product": "Wiórki kokosowe",
+              "amount": 1,
+              "unit": "Łyżeczka",
+              "grams": 3
+            }
+          ]
+        }
+      ],
+      "steps": [
+        "Wszystkie składniki razem zblendować, w razie potrzeby dodać wody."
+      ],
+      "suggestedSpices": [
+        "słodzik",
+        "cynamon"
+      ],
+      "tips": []
+    },
+    {
+      "id": "S04",
+      "name": "Szejk ze szpinakiem i owocami",
+      "sourcePlan": "Szejki Dominika",
+      "mealSlots": [
+        "Szejk"
+      ],
+      "servingsInBatch": 1,
+      "servingsEatenInPlan": 1,
+      "nutritionPerServing": {
+        "kcal": 799,
+        "protein_g": 47,
+        "fat_g": 24,
+        "carbs_g": 105,
+        "fiber_g": 12
+      },
+      "components": [
+        {
+          "name": "Szejk",
+          "scope": "portion",
+          "ingredients": [
+            {
+              "product": "Szpinak",
+              "amount": 1,
+              "unit": "Garść",
+              "grams": 25
+            },
+            {
+              "product": "Banan",
+              "amount": 1,
+              "unit": "Sztuka",
+              "grams": 120
+            },
+            {
+              "product": "Borówki amerykańskie",
+              "amount": 2,
+              "unit": "Garść",
+              "grams": 100
+            },
+            {
+              "product": "Odżywka białkowa (WPC)",
+              "amount": 1,
+              "unit": "Miarka",
+              "grams": 30
+            },
+            {
+              "product": "Masło orzechowe",
+              "amount": 2,
+              "unit": "Łyżeczka",
+              "grams": 30
+            },
+            {
+              "product": "Mleko UHT, 1,5% tłuszczu",
+              "amount": 1.4,
+              "unit": "Szklanka",
+              "grams": 350
+            },
+            {
+              "product": "Truskawki, mrożone",
+              "amount": 1.5,
+              "unit": "Szklanka",
+              "grams": 150
+            },
+            {
+              "product": "Mango, mrożone",
+              "amount": 0.5,
+              "unit": "Opakowanie",
+              "grams": 150
+            }
+          ]
+        }
+      ],
+      "steps": [
+        "Wszystkie składniki razem zblendować, w razie potrzeby dodać wody."
+      ],
+      "suggestedSpices": [
+        "słodzik",
+        "cynamon"
+      ],
+      "tips": []
+    },
+    {
+      "id": "M01",
+      "name": "Banan",
+      "sourcePlan": "Jadłospis Michaliny",
+      "mealSlots": [
+        "Przekąska"
+      ],
+      "servingsInBatch": 1,
+      "servingsEatenInPlan": 1,
+      "nutritionPerServing": {
+        "kcal": 116,
+        "protein_g": 1.2,
+        "fat_g": 0.4,
+        "carbs_g": 28,
+        "fiber_g": 2
+      },
+      "components": [
+        {
+          "name": "Przekąska",
+          "scope": "portion",
+          "ingredients": [
+            {
+              "product": "Banan",
+              "amount": 1,
+              "unit": "Sztuka",
+              "grams": 120
+            }
+          ]
+        }
+      ],
+      "steps": [
+        "Zjeść banana."
+      ],
+      "suggestedSpices": [],
+      "tips": []
+    },
+    {
+      "id": "M02",
+      "name": "Tortilla z pastą warzywną, szynką i halloumi",
+      "sourcePlan": "Jadłospis Michaliny",
+      "mealSlots": [
+        "Śniadanie"
+      ],
+      "servingsInBatch": 1,
+      "servingsEatenInPlan": 1,
+      "nutritionPerServing": {
+        "kcal": 531,
+        "protein_g": 26,
+        "fat_g": 30,
+        "carbs_g": 41,
+        "fiber_g": 9.9
+      },
+      "components": [
+        {
+          "name": "Tortilla",
+          "scope": "portion",
+          "ingredients": [
+            {
+              "product": "Tortilla pełnoziarnista",
+              "amount": 1,
+              "unit": "Sztuka",
+              "grams": 60
+            },
+            {
+              "product": "Pasta warzywna ze słodką cebulką i suszonymi pomidorami Wawrzyniec",
+              "amount": 3.5,
+              "unit": "Łyżeczka",
+              "grams": 35
+            },
+            {
+              "product": "Szynka z piersi kurczaka",
+              "amount": 2,
+              "unit": "Plaster",
+              "grams": 30
+            },
+            {
+              "product": "Rukola",
+              "amount": 1,
+              "unit": "Garść",
+              "grams": 20
+            },
+            {
+              "product": "Ogórek zielony (długi)",
+              "amount": 0.2,
+              "unit": "Sztuka",
+              "grams": 45
+            },
+            {
+              "product": "Suszone pomidory (w oleju z ziołami, odsączone)",
+              "amount": 1,
+              "unit": "Sztuka",
+              "grams": 15
+            },
+            {
+              "product": "Dynia, pestki, łuskane",
+              "amount": 1,
+              "unit": "Garść",
+              "grams": 15
+            },
+            {
+              "product": "Ser halloumi",
+              "amount": 1.5,
+              "unit": "Plaster",
+              "grams": 30
+            }
+          ]
+        }
+      ],
+      "steps": [
+        "Tortillę posmarować pastą, zawinąć w nią składniki.",
+        "Zawinięty placek można zawinąć w folię aluminiową i podgrzać."
+      ],
+      "suggestedSpices": [
+        "szczypiorek",
+        "natka pietruszki"
+      ],
+      "tips": []
+    },
+    {
+      "id": "M03",
+      "name": "Brownie fasolowe jednoporcjowe",
+      "sourcePlan": "Jadłospis Michaliny",
+      "mealSlots": [
+        "Drugie śniadanie"
+      ],
+      "servingsInBatch": 1,
+      "servingsEatenInPlan": 1,
+      "nutritionPerServing": {
+        "kcal": 507,
+        "protein_g": 24,
+        "fat_g": 22,
+        "carbs_g": 61,
+        "fiber_g": 9.6
+      },
+      "components": [
+        {
+          "name": "Brownie",
+          "scope": "portion",
+          "ingredients": [
+            {
+              "product": "Fasola czerwona w zalewie (konserwowa)",
+              "amount": 6,
+              "unit": "Łyżka",
+              "grams": 120
+            },
+            {
+              "product": "Banan",
+              "amount": 0.5,
+              "unit": "Sztuka",
+              "grams": 60
+            },
+            {
+              "product": "Jaja kurze całe",
+              "amount": 1,
+              "unit": "Sztuka",
+              "grams": 56
+            },
+            {
+              "product": "Erytrol",
+              "amount": 1,
+              "unit": "Łyżeczka",
+              "grams": 5
+            },
+            {
+              "product": "Olej rzepakowy",
+              "amount": 1.5,
+              "unit": "Łyżka",
+              "grams": 15
+            },
+            {
+              "product": "Kakao (proszek 11%)",
+              "amount": 1,
+              "unit": "Łyżka",
+              "grams": 10
+            },
+            {
+              "product": "Proszek do pieczenia",
+              "amount": 0.5,
+              "unit": "Łyżeczka",
+              "grams": 1.5
+            },
+            {
+              "product": "Borówki amerykańskie",
+              "amount": 1.2,
+              "unit": "Garść",
+              "grams": 60
+            },
+            {
+              "product": "Skyr waniliowy",
+              "amount": 0.5,
+              "unit": "Sztuka",
+              "grams": 75
+            }
+          ]
+        }
+      ],
+      "steps": [
+        "Odsącz fasolę z puszki, przelej wodą i wsyp do miski, dodaj pokrojonego banana. Zblenduj na gładką masę (mocno, żeby nie było kawałków fasoli) lub rozgnieć widelcem.",
+        "Wbij jajka, dodaj kakao, słodzik, proszek do pieczenia i olej. Wszystko dokładnie zmiksuj. Dodaj aromat waniliowy.",
+        "Małą blaszkę lub kokilkę wyłóż papierem do pieczenia i wlej masę.",
+        "Na wierzch posyp 5 g erytrytolu (1 łyżeczka) i borówkami (część wciśnij do środka ciasta).",
+        "Wstaw do piekarnika nagrzanego do 180°C na 40-50 minut.",
+        "Zjedz ze skyrem."
+      ],
+      "suggestedSpices": [],
+      "tips": [
+        "Ciasto można przygotować od razu w większej ilości, poporcjować i zamrozić nadmiar."
+      ]
+    },
+    {
+      "id": "M04",
+      "name": "Chilli con carne z indykiem (z ryżem)",
+      "sourcePlan": "Jadłospis Michaliny",
+      "mealSlots": [
+        "Obiad"
+      ],
+      "servingsInBatch": 2,
+      "servingsEatenInPlan": 1,
+      "nutritionPerServing": {
+        "kcal": 473,
+        "protein_g": 29,
+        "fat_g": 10,
+        "carbs_g": 73,
+        "fiber_g": 8.8
+      },
+      "components": [
+        {
+          "name": "Chilli con carne",
+          "scope": "batch",
+          "ingredients": [
+            {
+              "product": "Mięso mielone z indyka",
+              "amount": 2,
+              "unit": "Porcja",
+              "grams": 200
+            },
+            {
+              "product": "Fasola czerwona w zalewie (konserwowa)",
+              "amount": 0.2,
+              "unit": "Puszka",
+              "grams": 60
+            },
+            {
+              "product": "Kukurydza, konserwowa",
+              "amount": 0.2,
+              "unit": "Duża puszka",
+              "grams": 71
+            },
+            {
+              "product": "Cebula",
+              "amount": 1,
+              "unit": "Sztuka",
+              "grams": 100
+            },
+            {
+              "product": "Pomidory w puszce (krojone)",
+              "amount": 2,
+              "unit": "Porcja",
+              "grams": 200
+            },
+            {
+              "product": "Papryka czerwona",
+              "amount": 1,
+              "unit": "Sztuka",
+              "grams": 150
+            },
+            {
+              "product": "Ryż basmati",
+              "amount": 2,
+              "unit": "Porcja",
+              "grams": 100
+            },
+            {
+              "product": "Sól biała",
+              "amount": 2,
+              "unit": "Szczypta",
+              "grams": 2
+            },
+            {
+              "product": "Pieprz czarny mielony",
+              "amount": 2,
+              "unit": "Szczypta",
+              "grams": 2
+            },
+            {
+              "product": "Papryka chili (mielona)",
+              "amount": 2,
+              "unit": "Szczypta",
+              "grams": 2
+            },
+            {
+              "product": "Papryka słodka (mielona)",
+              "amount": 4,
+              "unit": "Szczypta",
+              "grams": 4
+            },
+            {
+              "product": "Kolendra (świeża)",
+              "amount": 5,
+              "unit": "Liść",
+              "grams": 5
+            }
+          ]
+        }
+      ],
+      "steps": [
+        "Ryż ugotuj według zaleceń producenta.",
+        "Na rozgrzanej patelni podsmaż drobno posiekaną cebulę.",
+        "Dodaj mięso, a następnie pokrojoną w kostkę paprykę i smaż przez kilka minut.",
+        "Na patelnię wlej pomidory, dodaj fasolę oraz kukurydzę, zagotuj.",
+        "Dopraw solą, pieprzem, papryką słodką oraz chili.",
+        "Podaj z ugotowanym ryżem i kolendrą."
+      ],
+      "suggestedSpices": [],
+      "tips": []
+    },
+    {
+      "id": "M05",
+      "name": "Pasta z łososia i serka + kanapki",
+      "sourcePlan": "Jadłospis Michaliny",
+      "mealSlots": [
+        "Kolacja"
+      ],
+      "servingsInBatch": 2,
+      "servingsEatenInPlan": 1,
+      "nutritionPerServing": {
+        "kcal": 518,
+        "protein_g": 36,
+        "fat_g": 19,
+        "carbs_g": 55,
+        "fiber_g": 7.8
+      },
+      "components": [
+        {
+          "name": "Pasta z łososia i serka",
+          "scope": "batch",
+          "ingredients": [
+            {
+              "product": "Szczypiorek",
+              "amount": 2,
+              "unit": "Łyżka",
+              "grams": 10
+            },
+            {
+              "product": "Twarożek - grani (Piątnica)",
+              "amount": 1,
+              "unit": "Opakowanie",
+              "grams": 150
+            },
+            {
+              "product": "Ogórki, konserwowe",
+              "amount": 2,
+              "unit": "Sztuka",
+              "grams": 100
+            },
+            {
+              "product": "Majonez light",
+              "amount": 1.5,
+              "unit": "Łyżeczka",
+              "grams": 15
+            },
+            {
+              "product": "Łosoś wędzony na gorąco",
+              "amount": 1,
+              "unit": "Opakowanie",
+              "grams": 125
+            }
+          ]
+        },
+        {
+          "name": "Dodatki do porcji pasty",
+          "scope": "portion",
+          "ingredients": [
+            {
+              "product": "Chleb graham",
+              "amount": 3,
+              "unit": "Kromka",
+              "grams": 90
+            },
+            {
+              "product": "Pomidor",
+              "amount": 0.5,
+              "unit": "Sztuka",
+              "grams": 70
+            },
+            {
+              "product": "Pietruszka, liście",
+              "amount": 2,
+              "unit": "Łyżeczka",
+              "grams": 12
+            },
+            {
+              "product": "Dynia, pestki, łuskane",
+              "amount": 1,
+              "unit": "Łyżka",
+              "grams": 10
+            }
+          ]
+        }
+      ],
+      "steps": [
+        "Widelcem rozgnieść łososia z serkiem, majonezem i posiekanym ogórkiem.",
+        "Dodać szczypiorek, doprawić.",
+        "Zrobić kanapki z jedną porcją pasty i podawać z warzywami."
+      ],
+      "suggestedSpices": [
+        "pieprz",
+        "zioła prowansalskie",
+        "ostra papryka",
+        "natka pietruszki"
+      ],
+      "tips": [],
+      "note": "Pasta: składniki na 2 porcje. Dodatki (pieczywo, warzywa): ilość na 1 porcję. Wartości odżywcze = 1 porcja pasty + dodatki."
+    },
+    {
+      "id": "M06",
+      "name": "Szejk z mlekiem a'la Snickers",
+      "sourcePlan": "Jadłospis Michaliny",
+      "mealSlots": [
+        "Śniadanie"
+      ],
+      "servingsInBatch": 1,
+      "servingsEatenInPlan": 1,
+      "nutritionPerServing": {
+        "kcal": 500,
+        "protein_g": 29,
+        "fat_g": 18,
+        "carbs_g": 60,
+        "fiber_g": 6
+      },
+      "components": [
+        {
+          "name": "Szejk",
+          "scope": "portion",
+          "ingredients": [
+            {
+              "product": "Daktyle, suszone",
+              "amount": 2,
+              "unit": "Sztuka",
+              "grams": 10
+            },
+            {
+              "product": "Odżywka białkowa (WPC)",
+              "amount": 0.5,
+              "unit": "Miarka",
+              "grams": 15
+            },
+            {
+              "product": "Kakao (proszek 11%)",
+              "amount": 1,
+              "unit": "Łyżka",
+              "grams": 10
+            },
+            {
+              "product": "Banan",
+              "amount": 1,
+              "unit": "Sztuka",
+              "grams": 120
+            },
+            {
+              "product": "Masło orzechowe",
+              "amount": 1.5,
+              "unit": "Łyżeczka",
+              "grams": 22
+            },
+            {
+              "product": "Mleko UHT, 1,5% tłuszczu",
+              "amount": 1,
+              "unit": "Szklanka",
+              "grams": 250
+            }
+          ]
+        }
+      ],
+      "steps": [
+        "Wszystkie składniki razem zblendować, w razie potrzeby dodać wody."
+      ],
+      "suggestedSpices": [
+        "słodzik",
+        "cynamon"
+      ],
+      "tips": []
+    },
+    {
+      "id": "M07",
+      "name": "Szejk z mlekiem a'la mango lassi",
+      "sourcePlan": "Jadłospis Michaliny",
+      "mealSlots": [
+        "Drugie śniadanie"
+      ],
+      "servingsInBatch": 1,
+      "servingsEatenInPlan": 1,
+      "nutritionPerServing": {
+        "kcal": 492,
+        "protein_g": 38,
+        "fat_g": 9.1,
+        "carbs_g": 62,
+        "fiber_g": 2.7
+      },
+      "components": [
+        {
+          "name": "Szejk",
+          "scope": "portion",
+          "ingredients": [
+            {
+              "product": "Jogurt naturalny 2,5% tł.",
+              "amount": 0.4,
+              "unit": "Opakowanie",
+              "grams": 150
+            },
+            {
+              "product": "Odżywka białkowa (WPC)",
+              "amount": 1,
+              "unit": "Miarka",
+              "grams": 30
+            },
+            {
+              "product": "Miód pszczeli",
+              "amount": 1,
+              "unit": "Łyżka",
+              "grams": 24
+            },
+            {
+              "product": "Kardamon",
+              "amount": 0.2,
+              "unit": "Łyżeczka",
+              "grams": 1
+            },
+            {
+              "product": "Mleko UHT, 1,5% tłuszczu",
+              "amount": 0.8,
+              "unit": "Szklanka",
+              "grams": 200
+            },
+            {
+              "product": "Mango, mrożone",
+              "amount": 0.5,
+              "unit": "Opakowanie",
+              "grams": 140
+            }
+          ]
+        }
+      ],
+      "steps": [
+        "Wszystkie składniki razem zblendować, w razie potrzeby dodać wody."
+      ],
+      "suggestedSpices": [
+        "słodzik",
+        "cynamon"
+      ],
+      "tips": []
+    },
+    {
+      "id": "M08",
+      "name": "Ryż smażony z kurczakiem, brokułami i marchewką",
+      "sourcePlan": "Jadłospis Michaliny",
+      "mealSlots": [
+        "Obiad"
+      ],
+      "servingsInBatch": 2,
+      "servingsEatenInPlan": 1,
+      "nutritionPerServing": {
+        "kcal": 502,
+        "protein_g": 35,
+        "fat_g": 18,
+        "carbs_g": 57,
+        "fiber_g": 6
+      },
+      "components": [
+        {
+          "name": "Ryż smażony",
+          "scope": "batch",
+          "ingredients": [
+            {
+              "product": "Ryż basmati",
+              "amount": 2,
+              "unit": "Porcja",
+              "grams": 100
+            },
+            {
+              "product": "Mięso z piersi kurczaka, bez skóry",
+              "amount": 2,
+              "unit": "Kawałek",
+              "grams": 200
+            },
+            {
+              "product": "Brokuły",
+              "amount": 0.5,
+              "unit": "Sztuka",
+              "grams": 250
+            },
+            {
+              "product": "Marchew",
+              "amount": 1,
+              "unit": "Sztuka",
+              "grams": 45
+            },
+            {
+              "product": "Oliwa z oliwek",
+              "amount": 1,
+              "unit": "Łyżka",
+              "grams": 10
+            },
+            {
+              "product": "Imbir",
+              "amount": 1,
+              "unit": "Plaster",
+              "grams": 5
+            },
+            {
+              "product": "Czosnek",
+              "amount": 2,
+              "unit": "Ząbek",
+              "grams": 10
+            },
+            {
+              "product": "Masło orzechowe",
+              "amount": 2,
+              "unit": "Łyżeczka",
+              "grams": 30
+            },
+            {
+              "product": "Sos sojowy",
+              "amount": 2,
+              "unit": "Łyżka",
+              "grams": 20
+            },
+            {
+              "product": "Woda",
+              "amount": 2,
+              "unit": "Łyżka",
+              "grams": 30
+            },
+            {
+              "product": "Sezam, nasiona",
+              "amount": 1,
+              "unit": "Łyżka",
+              "grams": 10
+            }
+          ]
+        }
+      ],
+      "steps": [
+        "Ryż ugotować w osolonej wodzie, odcedzić.",
+        "Na patelni na tłuszczu podsmażyć pokrojoną w kosteczkę pierś kurczaka, doprawić solą i pieprzem.",
+        "Dodać małe różyczki brokuła oraz obraną i pokrojoną w paseczki marchewkę. Smażyć ok. 5 minut, co chwilę mieszając, aż warzywa zmiękną (w razie potrzeby podlewać łyżką wody).",
+        "Dodać starty imbir i starty czosnek, podsmażyć.",
+        "Masło orzechowe wymieszać z sosem sojowym i wodą. Dodać na patelnię razem z ryżem i chwilę podsmażyć.",
+        "Na koniec posypać sezamem."
+      ],
+      "suggestedSpices": [],
+      "tips": []
+    },
+    {
+      "id": "M09",
+      "name": "Jaglanka budyniowa z owocami",
+      "sourcePlan": "Jadłospis Michaliny",
+      "mealSlots": [
+        "Śniadanie"
+      ],
+      "servingsInBatch": 1,
+      "servingsEatenInPlan": 1,
+      "nutritionPerServing": {
+        "kcal": 534,
+        "protein_g": 21,
+        "fat_g": 12,
+        "carbs_g": 84,
+        "fiber_g": 3.1
+      },
+      "components": [
+        {
+          "name": "Jaglanka",
+          "scope": "portion",
+          "ingredients": [
+            {
+              "product": "Mleko spożywcze, 2% tłuszczu",
+              "amount": 0.8,
+              "unit": "Szklanka",
+              "grams": 200
+            },
+            {
+              "product": "Budyń w proszku",
+              "amount": 2.5,
+              "unit": "Łyżka",
+              "grams": 20
+            },
+            {
+              "product": "Płatki jaglane",
+              "amount": 5,
+              "unit": "Łyżka",
+              "grams": 50
+            },
+            {
+              "product": "Erytrol",
+              "amount": 1,
+              "unit": "Łyżeczka",
+              "grams": 5
+            },
+            {
+              "product": "Migdały w płatkach",
+              "amount": 2,
+              "unit": "Łyżka",
+              "grams": 12
+            },
+            {
+              "product": "Skyr waniliowy",
+              "amount": 0.5,
+              "unit": "Sztuka",
+              "grams": 75
+            },
+            {
+              "product": "Borówki amerykańskie",
+              "amount": 1,
+              "unit": "Garść",
+              "grams": 50
+            }
+          ]
+        }
+      ],
+      "steps": [
+        "Odlać ok. 100 ml mleka i wymieszać w nim proszek budyniowy.",
+        "Płatki ugotować na pozostałym mleku z dodatkiem słodzika (opcjonalnie z wodą).",
+        "Pod koniec dodać budyń i gotować jeszcze chwilę, cały czas mieszając.",
+        "Jaglankę podać z dodatkami. Orzechy można podprażyć na suchej patelni."
+      ],
+      "suggestedSpices": [
+        "słodzik",
+        "cynamon"
+      ],
+      "tips": [
+        "Płatki jaglane to bogate źródło żelaza. Najlepszym zamiennikiem są płatki owsiane."
+      ]
+    },
+    {
+      "id": "M10",
+      "name": "Pudding proteinowy z owocami i granolą",
+      "sourcePlan": "Jadłospis Michaliny",
+      "mealSlots": [
+        "Drugie śniadanie"
+      ],
+      "servingsInBatch": 1,
+      "servingsEatenInPlan": 1,
+      "nutritionPerServing": {
+        "kcal": 485,
+        "protein_g": 28,
+        "fat_g": 14,
+        "carbs_g": 63,
+        "fiber_g": 7.4
+      },
+      "components": [
+        {
+          "name": "Pudding",
+          "scope": "portion",
+          "ingredients": [
+            {
+              "product": "Pudding Proteinowy (Pilos) - Lidl",
+              "amount": 1,
+              "unit": "Opakowanie",
+              "grams": 200
+            },
+            {
+              "product": "Banan",
+              "amount": 0.5,
+              "unit": "Sztuka",
+              "grams": 60
+            },
+            {
+              "product": "Granola",
+              "amount": 4.5,
+              "unit": "Łyżka",
+              "grams": 45
+            },
+            {
+              "product": "Borówki amerykańskie",
+              "amount": 2,
+              "unit": "Garść",
+              "grams": 100
+            }
+          ]
+        }
+      ],
+      "steps": [
+        "Zjeść pudding z owocami i granolą."
+      ],
+      "suggestedSpices": [],
+      "tips": []
+    },
+    {
+      "id": "M11",
+      "name": "Makaron azjatycki z kurczakiem",
+      "sourcePlan": "Jadłospis Michaliny",
+      "mealSlots": [
+        "Obiad"
+      ],
+      "servingsInBatch": 2,
+      "servingsEatenInPlan": 1,
+      "nutritionPerServing": {
+        "kcal": 475,
+        "protein_g": 33,
+        "fat_g": 12,
+        "carbs_g": 62,
+        "fiber_g": 5.2
+      },
+      "components": [
+        {
+          "name": "Makaron azjatycki",
+          "scope": "batch",
+          "ingredients": [
+            {
+              "product": "Makaron ryżowy",
+              "amount": 0.6,
+              "unit": "Szklanka",
+              "grams": 120
+            },
+            {
+              "product": "Masło orzechowe",
+              "amount": 2,
+              "unit": "Łyżeczka",
+              "grams": 30
+            },
+            {
+              "product": "Sos sojowy",
+              "amount": 2,
+              "unit": "Łyżka",
+              "grams": 20
+            },
+            {
+              "product": "Cukier",
+              "amount": 1,
+              "unit": "Łyżeczka",
+              "grams": 5
+            },
+            {
+              "product": "Sok z cytryny",
+              "amount": 2,
+              "unit": "Łyżka",
+              "grams": 12
+            },
+            {
+              "product": "Mięso z piersi kurczaka, bez skóry",
+              "amount": 2,
+              "unit": "Kawałek",
+              "grams": 200
+            },
+            {
+              "product": "Fasolka szparagowa, mrożona",
+              "amount": null,
+              "unit": null,
+              "grams": 100
+            },
+            {
+              "product": "Cukinia",
+              "amount": 0.4,
+              "unit": "Sztuka",
+              "grams": 120
+            },
+            {
+              "product": "Marchew",
+              "amount": 1,
+              "unit": "Sztuka",
+              "grams": 45
+            },
+            {
+              "product": "Szczypiorek",
+              "amount": 1,
+              "unit": "Łyżka",
+              "grams": 5
+            },
+            {
+              "product": "Orzechy arachidowe",
+              "amount": null,
+              "unit": null,
+              "grams": 10
+            }
+          ]
+        }
+      ],
+      "steps": [
+        "Makaron ryżowy ugotować zgodnie z instrukcją na opakowaniu.",
+        "Przygotować sos - wymieszać masło orzechowe, sos sojowy, cukier i sok z cytryny.",
+        "Mięso pokroić w kostkę i podsmażyć do zarumienienia.",
+        "Dodać pokrojone (najlepiej w paseczki) warzywa, smażyć do momentu, aż będą gotowe.",
+        "Dodać makaron ryżowy oraz sos. Całość wymieszać.",
+        "Podać z posiekanym szczypiorkiem i orzechami ziemnymi."
+      ],
+      "suggestedSpices": [
+        "sos sojowy",
+        "cukier",
+        "sok z cytryny"
+      ],
+      "tips": []
+    },
+    {
+      "id": "M12",
+      "name": "Śniadaniowa tortilla z szynką i serem",
+      "sourcePlan": "Jadłospis Michaliny",
+      "mealSlots": [
+        "Kolacja"
+      ],
+      "servingsInBatch": 1,
+      "servingsEatenInPlan": 1,
+      "nutritionPerServing": {
+        "kcal": 461,
+        "protein_g": 32,
+        "fat_g": 22,
+        "carbs_g": 34,
+        "fiber_g": 7.3
+      },
+      "components": [
+        {
+          "name": "Tortilla",
+          "scope": "portion",
+          "ingredients": [
+            {
+              "product": "Tortilla pełnoziarnista",
+              "amount": 1,
+              "unit": "Sztuka",
+              "grams": 61
+            },
+            {
+              "product": "Szynka z piersi kurczaka",
+              "amount": 4,
+              "unit": "Plaster",
+              "grams": 60
+            },
+            {
+              "product": "Ogórek",
+              "amount": 1,
+              "unit": "Sztuka",
+              "grams": 40
+            },
+            {
+              "product": "Pomidor",
+              "amount": 0.5,
+              "unit": "Sztuka",
+              "grams": 70
+            },
+            {
+              "product": "Mozzarella light",
+              "amount": 0.5,
+              "unit": "Sztuka",
+              "grams": 60
+            },
+            {
+              "product": "Rukola",
+              "amount": 1,
+              "unit": "Garść",
+              "grams": 20
+            },
+            {
+              "product": "Majonez light",
+              "amount": 2,
+              "unit": "Łyżeczka",
+              "grams": 20
+            }
+          ]
+        }
+      ],
+      "steps": [
+        "Tortillę posmaruj majonezem, wyłóż sałatę, szynkę, ser i warzywa.",
+        "Podgrzej na suchej patelni."
+      ],
+      "suggestedSpices": [],
+      "tips": []
+    },
+    {
+      "id": "M13",
+      "name": "Owsianka z borówkami i gorzką czekoladą",
+      "sourcePlan": "Jadłospis Michaliny",
+      "mealSlots": [
+        "Śniadanie"
+      ],
+      "servingsInBatch": 1,
+      "servingsEatenInPlan": 1,
+      "nutritionPerServing": {
+        "kcal": 513,
+        "protein_g": 24,
+        "fat_g": 15,
+        "carbs_g": 75,
+        "fiber_g": 7.4
+      },
+      "components": [
+        {
+          "name": "Owsianka",
+          "scope": "portion",
+          "ingredients": [
+            {
+              "product": "Czekolada gorzka",
+              "amount": 1,
+              "unit": "Kostka",
+              "grams": 6
+            },
+            {
+              "product": "Płatki owsiane",
+              "amount": 5,
+              "unit": "Łyżka",
+              "grams": 50
+            },
+            {
+              "product": "Orzechy włoskie",
+              "amount": 1,
+              "unit": "Łyżka",
+              "grams": 15
+            },
+            {
+              "product": "Skyr waniliowy",
+              "amount": 1,
+              "unit": "Opakowanie",
+              "grams": 150
+            },
+            {
+              "product": "Borówki amerykańskie",
+              "amount": 2.4,
+              "unit": "Garść",
+              "grams": 120
+            }
+          ]
+        }
+      ],
+      "steps": [
+        "Płatki ugotować na wodzie.",
+        "Podawać z pozostałymi składnikami."
+      ],
+      "suggestedSpices": [],
+      "tips": []
+    },
+    {
+      "id": "M14",
+      "name": "Szejk z mlekiem a'la tiramisu",
+      "sourcePlan": "Jadłospis Michaliny",
+      "mealSlots": [
+        "Drugie śniadanie"
+      ],
+      "servingsInBatch": 1,
+      "servingsEatenInPlan": 1,
+      "nutritionPerServing": {
+        "kcal": 542,
+        "protein_g": 36,
+        "fat_g": 16,
+        "carbs_g": 68,
+        "fiber_g": 5.8
+      },
+      "components": [
+        {
+          "name": "Szejk",
+          "scope": "portion",
+          "ingredients": [
+            {
+              "product": "Mleko spożywcze, 2% tłuszczu",
+              "amount": 1,
+              "unit": "Szklanka",
+              "grams": 250
+            },
+            {
+              "product": "Banan",
+              "amount": 1.5,
+              "unit": "Sztuka",
+              "grams": 180
+            },
+            {
+              "product": "Odżywka białkowa (WPC)",
+              "amount": 0.8,
+              "unit": "Miarka",
+              "grams": 25
+            },
+            {
+              "product": "Masło orzechowe",
+              "amount": 1,
+              "unit": "Łyżeczka",
+              "grams": 15
+            },
+            {
+              "product": "Kakao (proszek 11%)",
+              "amount": 1,
+              "unit": "Łyżka",
+              "grams": 10
+            },
+            {
+              "product": "Kawa rozpuszczalna (proszek)",
+              "amount": 1,
+              "unit": "Łyżeczka",
+              "grams": 2
+            }
+          ]
+        }
+      ],
+      "steps": [
+        "Wszystkie składniki razem zblendować, w razie potrzeby dodać wody."
+      ],
+      "suggestedSpices": [
+        "słodzik",
+        "cynamon"
+      ],
+      "tips": []
+    },
+    {
+      "id": "M15",
+      "name": "Sałatka z brokułem i jajkiem w sosie jogurtowo-czosnkowym",
+      "sourcePlan": "Jadłospis Michaliny",
+      "mealSlots": [
+        "Kolacja"
+      ],
+      "servingsInBatch": 1,
+      "servingsEatenInPlan": 1,
+      "nutritionPerServing": {
+        "kcal": 518,
+        "protein_g": 39,
+        "fat_g": 17,
+        "carbs_g": 56,
+        "fiber_g": 11
+      },
+      "components": [
+        {
+          "name": "Sałatka",
+          "scope": "portion",
+          "ingredients": [
+            {
+              "product": "Brokuły, mrożone",
+              "amount": 1.2,
+              "unit": "Szklanka",
+              "grams": 120
+            },
+            {
+              "product": "Jaja kurze całe",
+              "amount": 1,
+              "unit": "Sztuka",
+              "grams": 56
+            },
+            {
+              "product": "Pomidor",
+              "amount": 1,
+              "unit": "Sztuka",
+              "grams": 120
+            },
+            {
+              "product": "Papryka czerwona",
+              "amount": 0.5,
+              "unit": "Sztuka",
+              "grams": 70
+            },
+            {
+              "product": "Skyr naturalny, jogurt typu islandzkiego",
+              "amount": 1,
+              "unit": "Sztuka",
+              "grams": 150
+            },
+            {
+              "product": "Dynia, pestki, łuskane",
+              "amount": 1,
+              "unit": "Łyżka",
+              "grams": 10
+            },
+            {
+              "product": "Majonez light",
+              "amount": 1,
+              "unit": "Łyżeczka",
+              "grams": 10
+            },
+            {
+              "product": "Czosnek",
+              "amount": 1,
+              "unit": "Ząbek",
+              "grams": 5
+            },
+            {
+              "product": "Pietruszka, liście",
+              "amount": 2,
+              "unit": "Łyżka",
+              "grams": 24
+            },
+            {
+              "product": "Chleb graham",
+              "amount": 2,
+              "unit": "Kromka",
+              "grams": 60
+            }
+          ]
+        }
+      ],
+      "steps": [
+        "Brokuł ugotować tak, by był lekko twardy (najlepiej na parze - będzie miał ładniejszy kolor).",
+        "Jaja ugotować na twardo.",
+        "Warzywa i jaja pokroić i wymieszać.",
+        "Z jogurtu, majonezu, czosnku, posiekanej natki i przypraw przyrządzić sos i wymieszać z sałatką.",
+        "Podawać z pieczywem."
+      ],
+      "suggestedSpices": [
+        "sól",
+        "pieprz",
+        "oregano"
+      ],
+      "tips": []
+    },
+    {
+      "id": "M16",
+      "name": "Owsianka nocna czekoladowa z malinami",
+      "sourcePlan": "Jadłospis Michaliny",
+      "mealSlots": [
+        "Śniadanie"
+      ],
+      "servingsInBatch": 1,
+      "servingsEatenInPlan": 1,
+      "nutritionPerServing": {
+        "kcal": 510,
+        "protein_g": 36,
+        "fat_g": 12,
+        "carbs_g": 68,
+        "fiber_g": 11
+      },
+      "components": [
+        {
+          "name": "Owsianka nocna",
+          "scope": "portion",
+          "ingredients": [
+            {
+              "product": "Skyr waniliowy",
+              "amount": 1,
+              "unit": "Sztuka",
+              "grams": 150
+            },
+            {
+              "product": "Maliny, mrożone",
+              "amount": 0.1,
+              "unit": "Opakowanie",
+              "grams": 75
+            },
+            {
+              "product": "Płatki owsiane (błyskawiczne)",
+              "amount": 4.5,
+              "unit": "Łyżka",
+              "grams": 45
+            },
+            {
+              "product": "Odżywka białkowa (WPC)",
+              "amount": 0.4,
+              "unit": "Miarka",
+              "grams": 12
+            },
+            {
+              "product": "Mleko spożywcze, 2% tłuszczu",
+              "amount": 0.2,
+              "unit": "Szklanka",
+              "grams": 40
+            },
+            {
+              "product": "Czekolada gorzka",
+              "amount": 1,
+              "unit": "Kostka",
+              "grams": 6
+            },
+            {
+              "product": "Masło orzechowe",
+              "amount": 0.7,
+              "unit": "Łyżeczka",
+              "grams": 10
+            },
+            {
+              "product": "Kakao (proszek 11%)",
+              "amount": 0.5,
+              "unit": "Łyżka",
+              "grams": 5
+            }
+          ]
+        }
+      ],
+      "steps": [
+        "Płatki wymieszać z kakao, odżywką, połową jogurtu, masłem orzechowym, słodzikiem i mlekiem. Można dodać szczyptę soli. Włożyć na noc do lodówki.",
+        "Następnego dnia maliny rozmrozić w garnuszku lub mikrofalówce (można dodać słodzik).",
+        "Na dnie słoiczka/miski wyłożyć owoce, na nie owsiankę. Na górę wyłożyć pozostały jogurt i posypać startą czekoladą."
+      ],
+      "suggestedSpices": [
+        "słodzik",
+        "cynamon"
+      ],
+      "tips": [
+        "Owoce można od razu dodać w całości na owsiankę."
+      ]
+    },
+    {
+      "id": "M17",
+      "name": "Tortilla z pastą warzywną, szynką i mozzarellą + banan",
+      "sourcePlan": "Jadłospis Michaliny",
+      "mealSlots": [
+        "Drugie śniadanie"
+      ],
+      "servingsInBatch": 1,
+      "servingsEatenInPlan": 1,
+      "nutritionPerServing": {
+        "kcal": 516,
+        "protein_g": 27,
+        "fat_g": 18,
+        "carbs_g": 63,
+        "fiber_g": 10
+      },
+      "components": [
+        {
+          "name": "Tortilla",
+          "scope": "portion",
+          "ingredients": [
+            {
+              "product": "Tortilla pełnoziarnista",
+              "amount": 1,
+              "unit": "Sztuka",
+              "grams": 60
+            },
+            {
+              "product": "Pasta warzywna ze słodką cebulką i suszonymi pomidorami Wawrzyniec",
+              "amount": 3,
+              "unit": "Łyżeczka",
+              "grams": 30
+            },
+            {
+              "product": "Mozzarella light",
+              "amount": 0.5,
+              "unit": "Sztuka",
+              "grams": 60
+            },
+            {
+              "product": "Szynka z piersi kurczaka",
+              "amount": 2,
+              "unit": "Plaster",
+              "grams": 30
+            },
+            {
+              "product": "Ogórek zielony (długi)",
+              "amount": 0.2,
+              "unit": "Sztuka",
+              "grams": 45
+            },
+            {
+              "product": "Rzodkiewka",
+              "amount": 1,
+              "unit": "Sztuka",
+              "grams": 15
+            },
+            {
+              "product": "Rukola",
+              "amount": 0.5,
+              "unit": "Garść",
+              "grams": 10
+            }
+          ]
+        },
+        {
+          "name": "Przekąska - banan",
+          "scope": "portion",
+          "ingredients": [
+            {
+              "product": "Banan",
+              "amount": 1,
+              "unit": "Sztuka",
+              "grams": 120
+            }
+          ]
+        }
+      ],
+      "steps": [
+        "Tortillę posmarować pastą, zawinąć w nią składniki.",
+        "Zawinięty placek można zawinąć w folię aluminiową i podgrzać.",
+        "Dodatkowo zjeść banana."
+      ],
+      "suggestedSpices": [
+        "szczypiorek",
+        "natka pietruszki"
+      ],
+      "tips": []
+    },
+    {
+      "id": "M18",
+      "name": "Zapiekanka makaronowa z mięsem mielonym i serem 2.0",
+      "sourcePlan": "Jadłospis Michaliny",
+      "mealSlots": [
+        "Obiad"
+      ],
+      "servingsInBatch": 1,
+      "servingsEatenInPlan": 1,
+      "nutritionPerServing": {
+        "kcal": 530,
+        "protein_g": 39,
+        "fat_g": 16,
+        "carbs_g": 56,
+        "fiber_g": 8.9
+      },
+      "components": [
+        {
+          "name": "Zapiekanka",
+          "scope": "portion",
+          "ingredients": [
+            {
+              "product": "Makaron penne",
+              "amount": 0.7,
+              "unit": "Szklanka",
+              "grams": 50
+            },
+            {
+              "product": "Chude mięso mielone z szynki wieprzowej",
+              "amount": 0.2,
+              "unit": "Opakowanie",
+              "grams": 80
+            },
+            {
+              "product": "Oliwa z oliwek",
+              "amount": 0.5,
+              "unit": "Łyżka",
+              "grams": 5
+            },
+            {
+              "product": "Czosnek",
+              "amount": 1,
+              "unit": "Ząbek",
+              "grams": 5
+            },
+            {
+              "product": "Passata pomidorowa (przecier)",
+              "amount": 1,
+              "unit": "Porcja",
+              "grams": 100
+            },
+            {
+              "product": "Warzywa na patelnię włoskie",
+              "amount": 0.3,
+              "unit": "Opakowanie",
+              "grams": 150
+            },
+            {
+              "product": "Mozzarella light",
+              "amount": 0.5,
+              "unit": "Sztuka",
+              "grams": 60
+            }
+          ]
+        }
+      ],
+      "steps": [
+        "Makaron ugotować al dente.",
+        "Mięso doprawić i podsmażyć na oliwie z czosnkiem.",
+        "Dodać mrożone warzywa, passatę i przyprawy. Dusić, aż mięso i warzywa będą gotowe.",
+        "Wymieszać z makaronem.",
+        "Przełożyć do naczynia żaroodpornego, posypać startym serem i zapiec (ok. 15 min w 180°C)."
+      ],
+      "suggestedSpices": [
+        "wędzona papryka",
+        "cebula granulowana",
+        "chili",
+        "świeży pieprz",
+        "sól"
+      ],
+      "tips": [],
+      "note": "Przepis w źródle wspomina kukurydzę, ale nie ma jej na liście składników - pominięta."
+    },
+    {
+      "id": "M19",
+      "name": "Sałatka z halloumi, pomidorem malinowym, oliwkami i malinami",
+      "sourcePlan": "Jadłospis Michaliny",
+      "mealSlots": [
+        "Kolacja"
+      ],
+      "servingsInBatch": 1,
+      "servingsEatenInPlan": 1,
+      "nutritionPerServing": {
+        "kcal": 478,
+        "protein_g": 22,
+        "fat_g": 29,
+        "carbs_g": 37,
+        "fiber_g": 9.1
+      },
+      "components": [
+        {
+          "name": "Sałatka",
+          "scope": "portion",
+          "ingredients": [
+            {
+              "product": "Pomidor",
+              "amount": 1,
+              "unit": "Sztuka",
+              "grams": 110
+            },
+            {
+              "product": "Maliny",
+              "amount": 1,
+              "unit": "Garść",
+              "grams": 60
+            },
+            {
+              "product": "Oliwki zielone, marynowane, konserwowe",
+              "amount": 1,
+              "unit": "Łyżka",
+              "grams": 15
+            },
+            {
+              "product": "Oliwa z oliwek",
+              "amount": 0.5,
+              "unit": "Łyżka",
+              "grams": 5
+            },
+            {
+              "product": "Miód pszczeli",
+              "amount": 0.2,
+              "unit": "Łyżka",
+              "grams": 5
+            },
+            {
+              "product": "Musztarda",
+              "amount": 1,
+              "unit": "Łyżeczka",
+              "grams": 10
+            },
+            {
+              "product": "Chleb graham",
+              "amount": 1,
+              "unit": "Kromka",
+              "grams": 30
+            },
+            {
+              "product": "Orzechy włoskie",
+              "amount": 0.7,
+              "unit": "Łyżka",
+              "grams": 10
+            },
+            {
+              "product": "Ser halloumi",
+              "amount": 3,
+              "unit": "Plaster",
+              "grams": 60
+            },
+            {
+              "product": "Rukola",
+              "amount": 2,
+              "unit": "Garść",
+              "grams": 40
+            }
+          ]
+        }
+      ],
+      "steps": [
+        "Halloumi zgrilluj na patelni lub w grillownicy.",
+        "W międzyczasie wymieszaj oliwę, musztardę i miód.",
+        "Do miski włóż sałatę i wymieszaj z sosem.",
+        "Na wierzch dodaj pozostałe składniki.",
+        "Podawaj z grzanką z chleba."
+      ],
+      "suggestedSpices": [],
+      "tips": []
+    },
+    {
+      "id": "M20",
+      "name": "Przekąska - smoothie Solevita",
+      "sourcePlan": "Jadłospis Michaliny",
+      "mealSlots": [
+        "Przekąska"
+      ],
+      "servingsInBatch": 1,
+      "servingsEatenInPlan": 1,
+      "nutritionPerServing": {
+        "kcal": 140,
+        "protein_g": 1.5,
+        "fat_g": 0.2,
+        "carbs_g": 31,
+        "fiber_g": 2.2
+      },
+      "components": [
+        {
+          "name": "Przekąska",
+          "scope": "portion",
+          "ingredients": [
+            {
+              "product": "Smoothie owocowe Solevita",
+              "amount": 1,
+              "unit": "Sztuka",
+              "grams": 250
+            }
+          ]
+        }
+      ],
+      "steps": [
+        "Wypić smoothie."
+      ],
+      "suggestedSpices": [],
+      "tips": []
+    },
+    {
+      "id": "M21",
+      "name": "Omlet z pomidorkami i mozzarellą + pieczywo",
+      "sourcePlan": "Jadłospis Michaliny",
+      "mealSlots": [
+        "Śniadanie"
+      ],
+      "servingsInBatch": 1,
+      "servingsEatenInPlan": 1,
+      "nutritionPerServing": {
+        "kcal": 508,
+        "protein_g": 34,
+        "fat_g": 25,
+        "carbs_g": 40,
+        "fiber_g": 6.4
+      },
+      "components": [
+        {
+          "name": "Omlet",
+          "scope": "portion",
+          "ingredients": [
+            {
+              "product": "Pomidory koktajlowe",
+              "amount": 6,
+              "unit": "Sztuka",
+              "grams": 120
+            },
+            {
+              "product": "Oliwa z oliwek",
+              "amount": 0.5,
+              "unit": "Łyżka",
+              "grams": 5
+            },
+            {
+              "product": "Jaja kurze całe",
+              "amount": 2,
+              "unit": "Sztuka",
+              "grams": 112
+            },
+            {
+              "product": "Mozzarella light",
+              "amount": 0.5,
+              "unit": "Sztuka",
+              "grams": 60
+            },
+            {
+              "product": "Szczypiorek",
+              "amount": 2,
+              "unit": "Łyżeczka",
+              "grams": 10
+            },
+            {
+              "product": "Chleb graham",
+              "amount": 2,
+              "unit": "Kromka",
+              "grams": 60
+            },
+            {
+              "product": "Dynia, pestki, łuskane",
+              "amount": 1,
+              "unit": "Łyżeczka",
+              "grams": 5
+            },
+            {
+              "product": "Keczup",
+              "amount": 1,
+              "unit": "Łyżka",
+              "grams": 15
+            }
+          ]
+        }
+      ],
+      "steps": [
+        "Pomidorki przekroić wzdłuż.",
+        "Oliwę rozgrzać na patelni, ułożyć pomidorki miąższem do dołu i chwilę podsmażyć.",
+        "Jaja rozbełtać, doprawić i wylać na patelnię.",
+        "Zanim jajka się zetną, rozłożyć na nich startą mozzarellę i delikatnie wcisnąć w masę.",
+        "Smażyć na niewielkim ogniu do ścięcia jajek. Pod koniec posypać szczypiorkiem.",
+        "Na tej samej patelni podprażyć pieczywo i podać z omletem."
+      ],
+      "suggestedSpices": [
+        "pieprz",
+        "zioła prowansalskie"
+      ],
+      "tips": []
+    },
+    {
+      "id": "M22",
+      "name": "Proteinowe lody bananowo-owocowe na skyrze",
+      "sourcePlan": "Jadłospis Michaliny",
+      "mealSlots": [
+        "Drugie śniadanie"
+      ],
+      "servingsInBatch": 1,
+      "servingsEatenInPlan": 1,
+      "nutritionPerServing": {
+        "kcal": 495,
+        "protein_g": 29,
+        "fat_g": 14,
+        "carbs_g": 68,
+        "fiber_g": 11
+      },
+      "components": [
+        {
+          "name": "Lody",
+          "scope": "portion",
+          "ingredients": [
+            {
+              "product": "Banan",
+              "amount": 1.5,
+              "unit": "Sztuka",
+              "grams": 180
+            },
+            {
+              "product": "Maliny, mrożone",
+              "amount": 0.2,
+              "unit": "Opakowanie",
+              "grams": 100
+            },
+            {
+              "product": "Odżywka białkowa (WPC)",
+              "amount": 0.7,
+              "unit": "Miarka",
+              "grams": 20
+            },
+            {
+              "product": "Skyr waniliowy",
+              "amount": 0.5,
+              "unit": "Sztuka",
+              "grams": 75
+            },
+            {
+              "product": "Orzechy włoskie",
+              "amount": 1.3,
+              "unit": "Łyżka",
+              "grams": 20
+            }
+          ]
+        }
+      ],
+      "steps": [
+        "Pokroić banana na kawałki i zamrozić.",
+        "Zmiksować razem z pozostałymi owocami, odżywką i jogurtem. W razie potrzeby dodać wodę.",
+        "Podawać z orzechami."
+      ],
+      "suggestedSpices": [
+        "słodzik"
+      ],
+      "tips": []
+    },
+    {
+      "id": "M23",
+      "name": "Kotlety mielone drobiowe z ziemniakami i surówką",
+      "sourcePlan": "Jadłospis Michaliny",
+      "mealSlots": [
+        "Obiad"
+      ],
+      "servingsInBatch": 1,
+      "servingsEatenInPlan": 1,
+      "nutritionPerServing": {
+        "kcal": 478,
+        "protein_g": 32,
+        "fat_g": 12,
+        "carbs_g": 59,
+        "fiber_g": 11
+      },
+      "components": [
+        {
+          "name": "Kotlety + dodatki",
+          "scope": "portion",
+          "ingredients": [
+            {
+              "product": "Mielony filet z piersi indyka (bez skóry)",
+              "amount": 1,
+              "unit": "Porcja",
+              "grams": 100
+            },
+            {
+              "product": "Cukinia",
+              "amount": 0.2,
+              "unit": "Sztuka",
+              "grams": 75
+            },
+            {
+              "product": "Marchew",
+              "amount": 1,
+              "unit": "Sztuka",
+              "grams": 45
+            },
+            {
+              "product": "Cebula",
+              "amount": 0.5,
+              "unit": "Sztuka",
+              "grams": 50
+            },
+            {
+              "product": "Oliwa z oliwek",
+              "amount": 1,
+              "unit": "Łyżka",
+              "grams": 10
+            },
+            {
+              "product": "Buraczki wiórki",
+              "amount": 0.3,
+              "unit": "Opakowanie",
+              "grams": 150
+            },
+            {
+              "product": "Ziemniaki",
+              "amount": 3,
+              "unit": "Sztuka",
+              "grams": 210
+            }
+          ]
+        }
+      ],
+      "steps": [
+        "Mięso wymieszać ze startymi warzywami (cukinia i marchew) i posiekaną cebulą.",
+        "Uformować kotlety i usmażyć na oliwie lub upiec w piekarniku skropione oliwą (ok. 30 min, 180°C, obrócić w połowie).",
+        "Podawać z ugotowanymi ziemniakami i surówką z buraczków."
+      ],
+      "suggestedSpices": [
+        "majeranek",
+        "zioła prowansalskie",
+        "czosnek granulowany"
+      ],
+      "tips": []
+    },
+    {
+      "id": "M24",
+      "name": "Pinsa z sosem pomidorowym i mozzarellą + borówki",
+      "sourcePlan": "Jadłospis Michaliny",
+      "mealSlots": [
+        "Kolacja"
+      ],
+      "servingsInBatch": 1,
+      "servingsEatenInPlan": 1,
+      "nutritionPerServing": {
+        "kcal": 506,
+        "protein_g": 25,
+        "fat_g": 10,
+        "carbs_g": 80,
+        "fiber_g": 6.8
+      },
+      "components": [
+        {
+          "name": "Pinsa",
+          "scope": "portion",
+          "ingredients": [
+            {
+              "product": "Spód do pizzy Pinsa (Lidl/Biedronka)",
+              "amount": 0.5,
+              "unit": "Opakowanie",
+              "grams": 115
+            },
+            {
+              "product": "Passata pomidorowa (przecier)",
+              "amount": 0.5,
+              "unit": "Porcja",
+              "grams": 50
+            },
+            {
+              "product": "Bazylia (świeża)",
+              "amount": 3,
+              "unit": "Liść",
+              "grams": 3
+            },
+            {
+              "product": "Mozzarella light",
+              "amount": 0.5,
+              "unit": "Sztuka",
+              "grams": 60
+            },
+            {
+              "product": "Ser, parmezan",
+              "amount": 2,
+              "unit": "Łyżeczka",
+              "grams": 8
+            }
+          ]
+        },
+        {
+          "name": "Przekąska - borówki",
+          "scope": "portion",
+          "ingredients": [
+            {
+              "product": "Borówki amerykańskie",
+              "amount": 3,
+              "unit": "Garść",
+              "grams": 150
+            }
+          ]
+        }
+      ],
+      "steps": [
+        "Ciasto rozłożyć na blaszce wyłożonej papierem do pieczenia.",
+        "Passatę doprawić solą i ziołami.",
+        "Nałożyć pozostałe składniki i piec w piekarniku / air fryerze / na patelni według instrukcji na opakowaniu.",
+        "Dodatkowo zjeść borówki."
+      ],
+      "suggestedSpices": [
+        "oregano",
+        "bazylia",
+        "pieprz",
+        "sól"
+      ],
+      "tips": []
+    },
+    {
+      "id": "M25",
+      "name": "Omlet na słodko a'la naleśnik z jogurtem, masłem orzechowym i owocami",
+      "sourcePlan": "Jadłospis Michaliny",
+      "mealSlots": [
+        "Śniadanie"
+      ],
+      "servingsInBatch": 1,
+      "servingsEatenInPlan": 1,
+      "nutritionPerServing": {
+        "kcal": 502,
+        "protein_g": 24,
+        "fat_g": 19,
+        "carbs_g": 64,
+        "fiber_g": 7.2
+      },
+      "components": [
+        {
+          "name": "Omlet",
+          "scope": "portion",
+          "ingredients": [
+            {
+              "product": "Jaja kurze całe",
+              "amount": 1,
+              "unit": "Sztuka",
+              "grams": 56
+            },
+            {
+              "product": "Mąka pszenna, typ 1850",
+              "amount": 2.7,
+              "unit": "Łyżka",
+              "grams": 40
+            },
+            {
+              "product": "Mleko spożywcze, 2% tłuszczu",
+              "amount": 0.2,
+              "unit": "Szklanka",
+              "grams": 50
+            },
+            {
+              "product": "Proszek do pieczenia",
+              "amount": 0.3,
+              "unit": "Łyżeczka",
+              "grams": 1
+            },
+            {
+              "product": "Oliwa z oliwek",
+              "amount": 0.5,
+              "unit": "Łyżka",
+              "grams": 5
+            },
+            {
+              "product": "Skyr waniliowy",
+              "amount": 0.5,
+              "unit": "Sztuka",
+              "grams": 75
+            },
+            {
+              "product": "Banan",
+              "amount": 0.5,
+              "unit": "Sztuka",
+              "grams": 60
+            },
+            {
+              "product": "Borówki amerykańskie",
+              "amount": 1,
+              "unit": "Garść",
+              "grams": 50
+            },
+            {
+              "product": "Masło orzechowe",
+              "amount": 0.8,
+              "unit": "Łyżeczka",
+              "grams": 12
+            }
+          ]
+        }
+      ],
+      "steps": [
+        "Jajko zblendować z mąką, mlekiem, proszkiem do pieczenia i słodzikiem.",
+        "Smażyć masę na oliwie.",
+        "Podawać z dodatkami (skyr, masło orzechowe, owoce)."
+      ],
+      "suggestedSpices": [
+        "cynamon",
+        "kakao",
+        "słodzik"
+      ],
+      "tips": []
+    },
+    {
+      "id": "M26",
+      "name": "Serek wiejski z warzywami i pieczywem + nektarynka",
+      "sourcePlan": "Jadłospis Michaliny",
+      "mealSlots": [
+        "Drugie śniadanie"
+      ],
+      "servingsInBatch": 1,
+      "servingsEatenInPlan": 1,
+      "nutritionPerServing": {
+        "kcal": 500,
+        "protein_g": 35,
+        "fat_g": 17,
+        "carbs_g": 57,
+        "fiber_g": 8.8
+      },
+      "components": [
+        {
+          "name": "Serek z warzywami",
+          "scope": "portion",
+          "ingredients": [
+            {
+              "product": "Chleb graham",
+              "amount": 2,
+              "unit": "Kromka",
+              "grams": 60
+            },
+            {
+              "product": "Serek wiejski light",
+              "amount": 1,
+              "unit": "Sztuka",
+              "grams": 200
+            },
+            {
+              "product": "Szczypiorek",
+              "amount": 2,
+              "unit": "Łyżka",
+              "grams": 10
+            },
+            {
+              "product": "Pomidor",
+              "amount": 1,
+              "unit": "Sztuka",
+              "grams": 140
+            },
+            {
+              "product": "Rzodkiewka",
+              "amount": 2,
+              "unit": "Sztuka",
+              "grams": 30
+            },
+            {
+              "product": "Dynia, pestki, łuskane",
+              "amount": 1.3,
+              "unit": "Garść",
+              "grams": 20
+            }
+          ]
+        },
+        {
+          "name": "Przekąska - nektarynka",
+          "scope": "portion",
+          "ingredients": [
+            {
+              "product": "Nektarynka",
+              "amount": 1,
+              "unit": "Sztuka",
+              "grams": 100
+            }
+          ]
+        }
+      ],
+      "steps": [
+        "Warzywa drobno pokroić.",
+        "Wymieszać z serkiem, doprawić.",
+        "Zjeść z pieczywem.",
+        "Dodatkowo zjeść nektarynkę."
+      ],
+      "suggestedSpices": [
+        "pieprz",
+        "zioła prowansalskie",
+        "szczypiorek"
+      ],
+      "tips": []
+    },
+    {
+      "id": "M27",
+      "name": "Dorsz z brokułem i beszamelem",
+      "sourcePlan": "Jadłospis Michaliny",
+      "mealSlots": [
+        "Obiad"
+      ],
+      "servingsInBatch": 1,
+      "servingsEatenInPlan": 1,
+      "nutritionPerServing": {
+        "kcal": 523,
+        "protein_g": 39,
+        "fat_g": 13,
+        "carbs_g": 63,
+        "fiber_g": 6.5
+      },
+      "components": [
+        {
+          "name": "Dorsz z beszamelem",
+          "scope": "portion",
+          "ingredients": [
+            {
+              "product": "Dorsz, świeży, filety bez skóry",
+              "amount": 1.5,
+              "unit": "Kawałek",
+              "grams": 150
+            },
+            {
+              "product": "Ryż jaśminowy",
+              "amount": 1,
+              "unit": "Porcja",
+              "grams": 50
+            },
+            {
+              "product": "Czosnek",
+              "amount": 1,
+              "unit": "Ząbek",
+              "grams": 5
+            },
+            {
+              "product": "Oliwa z oliwek",
+              "amount": 1,
+              "unit": "Łyżeczka",
+              "grams": 5
+            },
+            {
+              "product": "Mleko spożywcze, 1,5 % tłuszczu",
+              "amount": 0.5,
+              "unit": "Szklanka",
+              "grams": 125
+            },
+            {
+              "product": "Masło ekstra",
+              "amount": 1,
+              "unit": "Łyżeczka",
+              "grams": 5
+            },
+            {
+              "product": "Mąka pszenna, typ 500",
+              "amount": 1,
+              "unit": "Łyżeczka",
+              "grams": 5
+            },
+            {
+              "product": "Sól biała",
+              "amount": 0.5,
+              "unit": "Łyżeczka",
+              "grams": 3
+            },
+            {
+              "product": "Pieprz czarny mielony",
+              "amount": 3,
+              "unit": "Szczypta",
+              "grams": 3
+            },
+            {
+              "product": "Gałka muszkatołowa (mielona)",
+              "amount": 1,
+              "unit": "Szczypta",
+              "grams": 1
+            },
+            {
+              "product": "Brokuły, mrożone",
+              "amount": 2,
+              "unit": "Szklanka",
+              "grams": 200
+            }
+          ]
+        }
+      ],
+      "steps": [
+        "Ryż ugotuj według zaleceń producenta.",
+        "Dorsza dopraw solą, pieprzem i natrzyj czosnkiem.",
+        "Usmaż rybę na patelni posmarowanej oliwą.",
+        "Różyczki brokułu wrzuć do wrzątku i gotuj ok. 5 min.",
+        "W osobnym garnku rozpuść masło, dodaj mąkę i smaż przez chwilę.",
+        "Stopniowo dodawaj mleko, mieszając trzepaczką, żeby nie powstały grudki.",
+        "Dopraw sos gałką muszkatołową, solą i pieprzem.",
+        "Dorsza podaj z ryżem, brokułem i sosem beszamelowym."
+      ],
+      "suggestedSpices": [],
+      "tips": [
+        "Parmezan możesz zamienić na tańszy grana padano."
+      ]
+    }
+  ],
+  "products": [
+    {
+      "name": "Ananas, plastry w soku (Dole Tropical Gold)",
+      "shoppingCategory": "Owoce i warzywa",
+      "gramsPerUnit": {
+        "Opakowanie": 227.0
+      },
+      "usedInRecipes": [
+        "S03"
+      ]
+    },
+    {
+      "name": "Banan",
+      "shoppingCategory": "Owoce i warzywa",
+      "gramsPerUnit": {
+        "Sztuka": 120.0
+      },
+      "usedInRecipes": [
+        "D04",
+        "D05",
+        "D08",
+        "D10",
+        "M01",
+        "M03",
+        "M06",
+        "M10",
+        "M14",
+        "M17",
+        "M22",
+        "M25",
+        "S01",
+        "S02",
+        "S03",
+        "S04"
+      ]
+    },
+    {
+      "name": "Baton protein 27%, Vitanella",
+      "shoppingCategory": "Słodycze",
+      "gramsPerUnit": {
+        "Sztuka": 49.0
+      },
+      "usedInRecipes": [
+        "D10"
+      ]
+    },
+    {
+      "name": "Bazylia (świeża)",
+      "shoppingCategory": "Zioła i przyprawy",
+      "gramsPerUnit": {
+        "Liść": 1.0
+      },
+      "usedInRecipes": [
+        "M24"
+      ]
+    },
+    {
+      "name": "Borówki amerykańskie",
+      "shoppingCategory": "Owoce i warzywa",
+      "gramsPerUnit": {
+        "Opakowanie": 125.0,
+        "Garść": 50.0
+      },
+      "usedInRecipes": [
+        "D08",
+        "D09",
+        "M03",
+        "M09",
+        "M10",
+        "M13",
+        "M24",
+        "M25",
+        "S04"
+      ]
+    },
+    {
+      "name": "Brokuły",
+      "shoppingCategory": "Owoce i warzywa",
+      "gramsPerUnit": {
+        "Sztuka": 500.0
+      },
+      "usedInRecipes": [
+        "M08"
+      ]
+    },
+    {
+      "name": "Brokuły, mrożone",
+      "shoppingCategory": "Owoce i warzywa",
+      "gramsPerUnit": {
+        "Szklanka": 100.0
+      },
+      "usedInRecipes": [
+        "M15",
+        "M27"
+      ]
+    },
+    {
+      "name": "Brzoskwinia",
+      "shoppingCategory": "Owoce i warzywa",
+      "gramsPerUnit": {
+        "Sztuka": {
+          "min": 85.0,
+          "max": 100.0,
+          "note": "różne wartości w przepisach"
+        }
+      },
+      "usedInRecipes": [
+        "D02",
+        "D08",
+        "S01"
+      ]
+    },
+    {
+      "name": "Budyń w proszku",
+      "shoppingCategory": "Pozostałe",
+      "gramsPerUnit": {
+        "Łyżka": 8.0,
+        "Łyżeczka": 4.0
+      },
+      "usedInRecipes": [
+        "D01",
+        "D02",
+        "D03",
+        "D04",
+        "M09"
+      ]
+    },
+    {
+      "name": "Buraczki wiórki",
+      "shoppingCategory": "Owoce i warzywa",
+      "gramsPerUnit": {
+        "Opakowanie": 500.0
+      },
+      "usedInRecipes": [
+        "M23"
+      ]
+    },
+    {
+      "name": "Bułka pełnoziarnista",
+      "shoppingCategory": "Pieczywo",
+      "gramsPerUnit": {
+        "Sztuka": 80.0
+      },
+      "usedInRecipes": [
+        "D13"
+      ]
+    },
+    {
+      "name": "Bułki grahamki",
+      "shoppingCategory": "Pieczywo",
+      "gramsPerUnit": {
+        "Sztuka": 65.0
+      },
+      "usedInRecipes": [
+        "D07"
+      ]
+    },
+    {
+      "name": "Cebula",
+      "shoppingCategory": "Owoce i warzywa",
+      "gramsPerUnit": {
+        "Sztuka": 100.0
+      },
+      "usedInRecipes": [
+        "D14",
+        "D15",
+        "M04",
+        "M23"
+      ]
+    },
+    {
+      "name": "Cebula czerwona",
+      "shoppingCategory": "Owoce i warzywa",
+      "gramsPerUnit": {
+        "Sztuka": 100.0
+      },
+      "usedInRecipes": [
+        "D07",
+        "D18"
+      ]
+    },
+    {
+      "name": "Chipsy Lay's paprykowe",
+      "shoppingCategory": "Słodycze",
+      "gramsPerUnit": {
+        "Opakowanie": 130.0
+      },
+      "usedInRecipes": [
+        "D18"
+      ]
+    },
+    {
+      "name": "Chleb graham",
+      "shoppingCategory": "Pieczywo",
+      "gramsPerUnit": {
+        "Kromka": 30.0
+      },
+      "usedInRecipes": [
+        "M05",
+        "M15",
+        "M19",
+        "M21",
+        "M26"
+      ]
+    },
+    {
+      "name": "Chude mięso mielone z szynki wieprzowej",
+      "shoppingCategory": "Mięso",
+      "gramsPerUnit": {
+        "Opakowanie": {
+          "min": 400.0,
+          "max": 500.0,
+          "note": "różne wartości w przepisach"
+        }
+      },
+      "usedInRecipes": [
+        "D18",
+        "M18"
+      ]
+    },
+    {
+      "name": "Cukier",
+      "shoppingCategory": "Słodycze",
+      "gramsPerUnit": {
+        "Łyżeczka": 5.0
+      },
+      "usedInRecipes": [
+        "M11"
+      ]
+    },
+    {
+      "name": "Cukinia",
+      "shoppingCategory": "Owoce i warzywa",
+      "gramsPerUnit": {
+        "Sztuka": {
+          "min": 300.0,
+          "max": 375.0,
+          "note": "różne wartości w przepisach"
+        }
+      },
+      "usedInRecipes": [
+        "M11",
+        "M23"
+      ]
+    },
+    {
+      "name": "Cytryna",
+      "shoppingCategory": "Owoce i warzywa",
+      "gramsPerUnit": {
+        "Sztuka": 80.0
+      },
+      "usedInRecipes": [
+        "D15"
+      ]
+    },
+    {
+      "name": "Czarne jagody, mrożone",
+      "shoppingCategory": "Owoce i warzywa",
+      "gramsPerUnit": {
+        "Łyżka": 20.0
+      },
+      "usedInRecipes": [
+        "D01",
+        "D10"
+      ]
+    },
+    {
+      "name": "Czekolada gorzka",
+      "shoppingCategory": "Słodycze",
+      "gramsPerUnit": {
+        "Kostka": 6.0
+      },
+      "usedInRecipes": [
+        "D04",
+        "M13",
+        "M16"
+      ]
+    },
+    {
+      "name": "Czosnek",
+      "shoppingCategory": "Owoce i warzywa",
+      "gramsPerUnit": {
+        "Ząbek": 5.0
+      },
+      "usedInRecipes": [
+        "D15",
+        "D16",
+        "M08",
+        "M15",
+        "M18",
+        "M27"
+      ]
+    },
+    {
+      "name": "Daktyle, suszone",
+      "shoppingCategory": "Owoce i warzywa",
+      "gramsPerUnit": {
+        "Sztuka": 5.0
+      },
+      "usedInRecipes": [
+        "M06",
+        "S02"
+      ]
+    },
+    {
+      "name": "Dorsz, świeży, filety bez skóry",
+      "shoppingCategory": "Ryby",
+      "gramsPerUnit": {
+        "Kawałek": 100.0
+      },
+      "usedInRecipes": [
+        "M27"
+      ]
+    },
+    {
+      "name": "Dynia, pestki, łuskane",
+      "shoppingCategory": "Orzechy i nasiona",
+      "gramsPerUnit": {
+        "Garść": {
+          "min": 15.0,
+          "max": 15.4,
+          "note": "różne wartości w przepisach"
+        },
+        "Łyżka": 10.0,
+        "Łyżeczka": 5.0
+      },
+      "usedInRecipes": [
+        "M02",
+        "M05",
+        "M15",
+        "M21",
+        "M26"
+      ]
+    },
+    {
+      "name": "Dżem 100% owoców (różne rodzaje)",
+      "shoppingCategory": "Słodycze",
+      "gramsPerUnit": {
+        "Łyżka": 20.0
+      },
+      "usedInRecipes": [
+        "D05"
+      ]
+    },
+    {
+      "name": "Erytrol",
+      "shoppingCategory": "Pozostałe",
+      "gramsPerUnit": {
+        "Łyżeczka": 5.0
+      },
+      "usedInRecipes": [
+        "M03",
+        "M09"
+      ]
+    },
+    {
+      "name": "Fasola czerwona w zalewie (konserwowa)",
+      "shoppingCategory": "Strączkowe",
+      "gramsPerUnit": {
+        "Puszka": {
+          "min": 240.0,
+          "max": 300.0,
+          "note": "różne wartości w przepisach"
+        },
+        "Łyżka": 20.0
+      },
+      "usedInRecipes": [
+        "D14",
+        "M03",
+        "M04"
+      ]
+    },
+    {
+      "name": "Fasolka szparagowa, mrożona",
+      "shoppingCategory": "Owoce i warzywa",
+      "gramsPerUnit": {},
+      "usedInRecipes": [
+        "M11"
+      ]
+    },
+    {
+      "name": "Flips chrupki kukurydziane o smaku Toffi",
+      "shoppingCategory": "Słodycze",
+      "gramsPerUnit": {
+        "Opakowanie": 70.0
+      },
+      "usedInRecipes": [
+        "D12"
+      ]
+    },
+    {
+      "name": "Gałka muszkatołowa (mielona)",
+      "shoppingCategory": "Zioła i przyprawy",
+      "gramsPerUnit": {
+        "Szczypta": 1.0
+      },
+      "usedInRecipes": [
+        "M27"
+      ]
+    },
+    {
+      "name": "Granola",
+      "shoppingCategory": "Zbożowe",
+      "gramsPerUnit": {
+        "Łyżka": 10.0
+      },
+      "usedInRecipes": [
+        "M10"
+      ]
+    },
+    {
+      "name": "Imbir",
+      "shoppingCategory": "Owoce i warzywa",
+      "gramsPerUnit": {
+        "Plaster": 5.0
+      },
+      "usedInRecipes": [
+        "M08"
+      ]
+    },
+    {
+      "name": "Jabłko",
+      "shoppingCategory": "Owoce i warzywa",
+      "gramsPerUnit": {
+        "Sztuka": 150.0
+      },
+      "usedInRecipes": [
+        "D01",
+        "D06",
+        "D11"
+      ]
+    },
+    {
+      "name": "Jaja kurze całe",
+      "shoppingCategory": "Nabiał",
+      "gramsPerUnit": {
+        "Sztuka": 56.0
+      },
+      "usedInRecipes": [
+        "D05",
+        "D07",
+        "M03",
+        "M15",
+        "M21",
+        "M25"
+      ]
+    },
+    {
+      "name": "Jogurt naturalny 2,5% tł.",
+      "shoppingCategory": "Nabiał",
+      "gramsPerUnit": {
+        "Opakowanie": 375.0
+      },
+      "usedInRecipes": [
+        "M07"
+      ]
+    },
+    {
+      "name": "Kakao (proszek 11%)",
+      "shoppingCategory": "Pozostałe",
+      "gramsPerUnit": {
+        "Łyżka": 10.0
+      },
+      "usedInRecipes": [
+        "D06",
+        "M03",
+        "M06",
+        "M14",
+        "M16",
+        "S02"
+      ]
+    },
+    {
+      "name": "Kaki (persymona)",
+      "shoppingCategory": "Owoce i warzywa",
+      "gramsPerUnit": {
+        "Sztuka": 250.0
+      },
+      "usedInRecipes": [
+        "D09"
+      ]
+    },
+    {
+      "name": "Kardamon",
+      "shoppingCategory": "Zioła i przyprawy",
+      "gramsPerUnit": {
+        "Łyżeczka": 5.0
+      },
+      "usedInRecipes": [
+        "M07"
+      ]
+    },
+    {
+      "name": "Kawa rozpuszczalna (proszek)",
+      "shoppingCategory": "Napoje",
+      "gramsPerUnit": {
+        "Łyżeczka": 2.0
+      },
+      "usedInRecipes": [
+        "D06",
+        "M14"
+      ]
+    },
+    {
+      "name": "Keczup",
+      "shoppingCategory": "Pozostałe",
+      "gramsPerUnit": {
+        "Łyżka": 15.0
+      },
+      "usedInRecipes": [
+        "M21"
+      ]
+    },
+    {
+      "name": "Kiwi",
+      "shoppingCategory": "Owoce i warzywa",
+      "gramsPerUnit": {
+        "Sztuka": 75.0
+      },
+      "usedInRecipes": [
+        "D12"
+      ]
+    },
+    {
+      "name": "Kolendra (świeża)",
+      "shoppingCategory": "Zioła i przyprawy",
+      "gramsPerUnit": {
+        "Łyżeczka": 5.0,
+        "Liść": 1.0
+      },
+      "usedInRecipes": [
+        "D14",
+        "M04"
+      ]
+    },
+    {
+      "name": "Kukurydza, konserwowa",
+      "shoppingCategory": "Owoce i warzywa",
+      "gramsPerUnit": {
+        "Mała puszka": 70.0,
+        "Duża puszka": 355.0
+      },
+      "usedInRecipes": [
+        "D14",
+        "D18",
+        "M04"
+      ]
+    },
+    {
+      "name": "Majonez light",
+      "shoppingCategory": "Pozostałe",
+      "gramsPerUnit": {
+        "Łyżeczka": 10.0
+      },
+      "usedInRecipes": [
+        "M05",
+        "M12",
+        "M15"
+      ]
+    },
+    {
+      "name": "Makaron lasagne",
+      "shoppingCategory": "Zbożowe",
+      "gramsPerUnit": {
+        "Płat": 16.7
+      },
+      "usedInRecipes": [
+        "D19"
+      ]
+    },
+    {
+      "name": "Makaron penne",
+      "shoppingCategory": "Zbożowe",
+      "gramsPerUnit": {
+        "Szklanka": 71.4
+      },
+      "usedInRecipes": [
+        "M18"
+      ]
+    },
+    {
+      "name": "Makaron ryżowy",
+      "shoppingCategory": "Zbożowe",
+      "gramsPerUnit": {
+        "Szklanka": 200.0
+      },
+      "usedInRecipes": [
+        "M11"
+      ]
+    },
+    {
+      "name": "Maliny",
+      "shoppingCategory": "Owoce i warzywa",
+      "gramsPerUnit": {
+        "Garść": 60.0
+      },
+      "usedInRecipes": [
+        "M19"
+      ]
+    },
+    {
+      "name": "Maliny, mrożone",
+      "shoppingCategory": "Owoce i warzywa",
+      "gramsPerUnit": {
+        "Łyżka": 20.0,
+        "Opakowanie": {
+          "min": 500.0,
+          "max": 750.0,
+          "note": "różne wartości w przepisach"
+        }
+      },
+      "usedInRecipes": [
+        "D03",
+        "M16",
+        "M22"
+      ]
+    },
+    {
+      "name": "Mango, mrożone",
+      "shoppingCategory": "Owoce i warzywa",
+      "gramsPerUnit": {
+        "Opakowanie": {
+          "min": 280.0,
+          "max": 300.0,
+          "note": "różne wartości w przepisach"
+        }
+      },
+      "usedInRecipes": [
+        "M07",
+        "S04"
+      ]
+    },
+    {
+      "name": "Marchew",
+      "shoppingCategory": "Owoce i warzywa",
+      "gramsPerUnit": {
+        "Sztuka": 45.0
+      },
+      "usedInRecipes": [
+        "M08",
+        "M11",
+        "M23"
+      ]
+    },
+    {
+      "name": "Masło ekstra",
+      "shoppingCategory": "Tłuszcze",
+      "gramsPerUnit": {
+        "Łyżeczka": 5.0
+      },
+      "usedInRecipes": [
+        "M27"
+      ]
+    },
+    {
+      "name": "Masło orzechowe",
+      "shoppingCategory": "Orzechy i nasiona",
+      "gramsPerUnit": {
+        "Łyżeczka": {
+          "min": 14.3,
+          "max": 15.0,
+          "note": "różne wartości w przepisach"
+        }
+      },
+      "usedInRecipes": [
+        "D05",
+        "D15",
+        "M06",
+        "M08",
+        "M11",
+        "M14",
+        "M16",
+        "M25",
+        "S01",
+        "S02",
+        "S04"
+      ]
+    },
+    {
+      "name": "Mielony filet z piersi indyka (bez skóry)",
+      "shoppingCategory": "Mięso",
+      "gramsPerUnit": {
+        "Porcja": 100.0
+      },
+      "usedInRecipes": [
+        "M23"
+      ]
+    },
+    {
+      "name": "Migdały w płatkach",
+      "shoppingCategory": "Orzechy i nasiona",
+      "gramsPerUnit": {
+        "Łyżka": 6.0
+      },
+      "usedInRecipes": [
+        "D01",
+        "D02",
+        "D03",
+        "D04",
+        "D06",
+        "M09"
+      ]
+    },
+    {
+      "name": "Miód pszczeli",
+      "shoppingCategory": "Słodycze",
+      "gramsPerUnit": {
+        "Łyżka": {
+          "min": 24.0,
+          "max": 25.0,
+          "note": "różne wartości w przepisach"
+        }
+      },
+      "usedInRecipes": [
+        "M07",
+        "M19"
+      ]
+    },
+    {
+      "name": "Mięso mielone z indyka",
+      "shoppingCategory": "Mięso",
+      "gramsPerUnit": {
+        "Porcja": 100.0
+      },
+      "usedInRecipes": [
+        "D14",
+        "M04"
+      ]
+    },
+    {
+      "name": "Mięso mielone z piersi kurczaka",
+      "shoppingCategory": "Mięso",
+      "gramsPerUnit": {
+        "Porcja": 100.0
+      },
+      "usedInRecipes": [
+        "D19"
+      ]
+    },
+    {
+      "name": "Mięso z piersi kurczaka, bez skóry",
+      "shoppingCategory": "Mięso",
+      "gramsPerUnit": {
+        "Kawałek": 100.0
+      },
+      "usedInRecipes": [
+        "D13",
+        "D15",
+        "D16",
+        "M08",
+        "M11"
+      ]
+    },
+    {
+      "name": "Mleczko kokosowe (12%)",
+      "shoppingCategory": "Pozostałe",
+      "gramsPerUnit": {
+        "Łyżka": 20.0
+      },
+      "usedInRecipes": [
+        "S03"
+      ]
+    },
+    {
+      "name": "Mleko spożywcze, 1,5 % tłuszczu",
+      "shoppingCategory": "Nabiał",
+      "gramsPerUnit": {
+        "Szklanka": 250.0
+      },
+      "usedInRecipes": [
+        "M27"
+      ]
+    },
+    {
+      "name": "Mleko spożywcze, 2% tłuszczu",
+      "shoppingCategory": "Nabiał",
+      "gramsPerUnit": {
+        "Szklanka": {
+          "min": 200.0,
+          "max": 250.0,
+          "note": "różne wartości w przepisach"
+        }
+      },
+      "usedInRecipes": [
+        "M09",
+        "M14",
+        "M16",
+        "M25"
+      ]
+    },
+    {
+      "name": "Mleko UHT, 1,5% tłuszczu",
+      "shoppingCategory": "Nabiał",
+      "gramsPerUnit": {
+        "Szklanka": 250.0
+      },
+      "usedInRecipes": [
+        "D01",
+        "D02",
+        "D03",
+        "D04",
+        "D05",
+        "D06",
+        "D10",
+        "M06",
+        "M07",
+        "S02",
+        "S03",
+        "S04"
+      ]
+    },
+    {
+      "name": "Mozzarella light",
+      "shoppingCategory": "Nabiał",
+      "gramsPerUnit": {
+        "Sztuka": 120.0
+      },
+      "usedInRecipes": [
+        "D13",
+        "D17",
+        "D19",
+        "M12",
+        "M17",
+        "M18",
+        "M21",
+        "M24"
+      ]
+    },
+    {
+      "name": "Musztarda",
+      "shoppingCategory": "Pozostałe",
+      "gramsPerUnit": {
+        "Łyżeczka": 10.0
+      },
+      "usedInRecipes": [
+        "M19"
+      ]
+    },
+    {
+      "name": "Mąka pszenna, typ 1850",
+      "shoppingCategory": "Zbożowe",
+      "gramsPerUnit": {
+        "Łyżka": 14.8
+      },
+      "usedInRecipes": [
+        "D05",
+        "M25"
+      ]
+    },
+    {
+      "name": "Mąka pszenna, typ 500",
+      "shoppingCategory": "Zbożowe",
+      "gramsPerUnit": {
+        "Łyżeczka": 5.0
+      },
+      "usedInRecipes": [
+        "M27"
+      ]
+    },
+    {
+      "name": "Nektarynka",
+      "shoppingCategory": "Owoce i warzywa",
+      "gramsPerUnit": {
+        "Sztuka": 100.0
+      },
+      "usedInRecipes": [
+        "D03",
+        "M26"
+      ]
+    },
+    {
+      "name": "Odżywka białkowa (WPC)",
+      "shoppingCategory": "Nabiał",
+      "gramsPerUnit": {
+        "Miarka": {
+          "min": 28.6,
+          "max": 35.0,
+          "note": "różne wartości w przepisach"
+        }
+      },
+      "usedInRecipes": [
+        "D01",
+        "D02",
+        "D03",
+        "D10",
+        "M06",
+        "M07",
+        "M14",
+        "M16",
+        "M22",
+        "S02",
+        "S03",
+        "S04"
+      ]
+    },
+    {
+      "name": "Ogórek",
+      "shoppingCategory": "Owoce i warzywa",
+      "gramsPerUnit": {
+        "Sztuka": 40.0
+      },
+      "usedInRecipes": [
+        "M12"
+      ]
+    },
+    {
+      "name": "Ogórek zielony (długi)",
+      "shoppingCategory": "Owoce i warzywa",
+      "gramsPerUnit": {
+        "Sztuka": {
+          "min": 180.0,
+          "max": 225.0,
+          "note": "różne wartości w przepisach"
+        }
+      },
+      "usedInRecipes": [
+        "D11",
+        "D16",
+        "M02",
+        "M17"
+      ]
+    },
+    {
+      "name": "Ogórki, konserwowe",
+      "shoppingCategory": "Owoce i warzywa",
+      "gramsPerUnit": {
+        "Sztuka": 50.0
+      },
+      "usedInRecipes": [
+        "M05"
+      ]
+    },
+    {
+      "name": "Olej rzepakowy",
+      "shoppingCategory": "Tłuszcze",
+      "gramsPerUnit": {
+        "Łyżka": 10.0
+      },
+      "usedInRecipes": [
+        "D05",
+        "D07",
+        "D13",
+        "D14",
+        "D15",
+        "D16",
+        "D18",
+        "D19",
+        "M03"
+      ]
+    },
+    {
+      "name": "Oliwa z oliwek",
+      "shoppingCategory": "Tłuszcze",
+      "gramsPerUnit": {
+        "Łyżka": 10.0,
+        "Łyżeczka": 5.0
+      },
+      "usedInRecipes": [
+        "M08",
+        "M18",
+        "M19",
+        "M21",
+        "M23",
+        "M25",
+        "M27"
+      ]
+    },
+    {
+      "name": "Oliwki zielone, marynowane, konserwowe",
+      "shoppingCategory": "Owoce i warzywa",
+      "gramsPerUnit": {
+        "Łyżka": 15.0
+      },
+      "usedInRecipes": [
+        "M19"
+      ]
+    },
+    {
+      "name": "Orzechy arachidowe",
+      "shoppingCategory": "Orzechy i nasiona",
+      "gramsPerUnit": {},
+      "usedInRecipes": [
+        "M11"
+      ]
+    },
+    {
+      "name": "Orzechy brazylijskie",
+      "shoppingCategory": "Orzechy i nasiona",
+      "gramsPerUnit": {
+        "Sztuka": 4.0
+      },
+      "usedInRecipes": [
+        "D08",
+        "D09",
+        "D12"
+      ]
+    },
+    {
+      "name": "Orzechy włoskie",
+      "shoppingCategory": "Orzechy i nasiona",
+      "gramsPerUnit": {
+        "Łyżka": {
+          "min": 14.3,
+          "max": 15.4,
+          "note": "różne wartości w przepisach"
+        }
+      },
+      "usedInRecipes": [
+        "M13",
+        "M19",
+        "M22"
+      ]
+    },
+    {
+      "name": "Papryczka ostra (chili)",
+      "shoppingCategory": "Owoce i warzywa",
+      "gramsPerUnit": {
+        "Sztuka": 20.0
+      },
+      "usedInRecipes": [
+        "D18"
+      ]
+    },
+    {
+      "name": "Papryka chili (mielona)",
+      "shoppingCategory": "Zioła i przyprawy",
+      "gramsPerUnit": {
+        "Szczypta": 1.0
+      },
+      "usedInRecipes": [
+        "D14",
+        "M04"
+      ]
+    },
+    {
+      "name": "Papryka czerwona",
+      "shoppingCategory": "Owoce i warzywa",
+      "gramsPerUnit": {
+        "Sztuka": {
+          "min": 140.0,
+          "max": 150.0,
+          "note": "różne wartości w przepisach"
+        }
+      },
+      "usedInRecipes": [
+        "D11",
+        "D13",
+        "D14",
+        "D15",
+        "M04",
+        "M15"
+      ]
+    },
+    {
+      "name": "Papryka słodka (mielona)",
+      "shoppingCategory": "Zioła i przyprawy",
+      "gramsPerUnit": {
+        "Szczypta": 1.0
+      },
+      "usedInRecipes": [
+        "D14",
+        "M04"
+      ]
+    },
+    {
+      "name": "Passata pomidorowa (przecier)",
+      "shoppingCategory": "Owoce i warzywa",
+      "gramsPerUnit": {
+        "Porcja": 100.0
+      },
+      "usedInRecipes": [
+        "D15",
+        "D17",
+        "M18",
+        "M24"
+      ]
+    },
+    {
+      "name": "Pasta warzywna ze słodką cebulką i suszonymi pomidorami Wawrzyniec",
+      "shoppingCategory": "Pozostałe",
+      "gramsPerUnit": {
+        "Łyżeczka": 10.0
+      },
+      "usedInRecipes": [
+        "M02",
+        "M17"
+      ]
+    },
+    {
+      "name": "Pieprz czarny mielony",
+      "shoppingCategory": "Zioła i przyprawy",
+      "gramsPerUnit": {
+        "Szczypta": 1.0
+      },
+      "usedInRecipes": [
+        "M04",
+        "M27"
+      ]
+    },
+    {
+      "name": "Pietruszka, liście",
+      "shoppingCategory": "Owoce i warzywa",
+      "gramsPerUnit": {
+        "Łyżeczka": 6.0,
+        "Łyżka": 12.0
+      },
+      "usedInRecipes": [
+        "M05",
+        "M15"
+      ]
+    },
+    {
+      "name": "Pita",
+      "shoppingCategory": "Pieczywo",
+      "gramsPerUnit": {
+        "Sztuka": 60.0
+      },
+      "usedInRecipes": [
+        "D14"
+      ]
+    },
+    {
+      "name": "Pomidor",
+      "shoppingCategory": "Owoce i warzywa",
+      "gramsPerUnit": {
+        "Sztuka": {
+          "min": 110.0,
+          "max": 140.0,
+          "note": "różne wartości w przepisach"
+        }
+      },
+      "usedInRecipes": [
+        "D16",
+        "D18",
+        "M05",
+        "M12",
+        "M15",
+        "M19",
+        "M26"
+      ]
+    },
+    {
+      "name": "Pomidory koktajlowe",
+      "shoppingCategory": "Owoce i warzywa",
+      "gramsPerUnit": {
+        "Garść": 100.0,
+        "Sztuka": 20.0
+      },
+      "usedInRecipes": [
+        "D11",
+        "D13",
+        "D17",
+        "M21"
+      ]
+    },
+    {
+      "name": "Pomidory w puszce (krojone)",
+      "shoppingCategory": "Owoce i warzywa",
+      "gramsPerUnit": {
+        "Opakowanie": 400.0,
+        "Puszka": 400.0,
+        "Porcja": 100.0
+      },
+      "usedInRecipes": [
+        "D07",
+        "D14",
+        "D19",
+        "M04"
+      ]
+    },
+    {
+      "name": "Proszek do pieczenia",
+      "shoppingCategory": "Pozostałe",
+      "gramsPerUnit": {
+        "Łyżeczka": {
+          "min": 3.0,
+          "max": 3.3,
+          "note": "różne wartości w przepisach"
+        }
+      },
+      "usedInRecipes": [
+        "D05",
+        "M03",
+        "M25"
+      ]
+    },
+    {
+      "name": "Pudding proteinowy (Go Active) - Biedronka",
+      "shoppingCategory": "Nabiał",
+      "gramsPerUnit": {
+        "Opakowanie": 200.0
+      },
+      "usedInRecipes": [
+        "D04"
+      ]
+    },
+    {
+      "name": "Pudding Proteinowy (Pilos) - Lidl",
+      "shoppingCategory": "Nabiał",
+      "gramsPerUnit": {
+        "Opakowanie": 200.0
+      },
+      "usedInRecipes": [
+        "M10"
+      ]
+    },
+    {
+      "name": "Płatki jaglane",
+      "shoppingCategory": "Zbożowe",
+      "gramsPerUnit": {
+        "Łyżka": 10.0
+      },
+      "usedInRecipes": [
+        "M09"
+      ]
+    },
+    {
+      "name": "Płatki owsiane",
+      "shoppingCategory": "Zbożowe",
+      "gramsPerUnit": {
+        "Łyżka": 10.0
+      },
+      "usedInRecipes": [
+        "D01",
+        "D02",
+        "D03",
+        "D04",
+        "D06",
+        "M13",
+        "S01",
+        "S02"
+      ]
+    },
+    {
+      "name": "Płatki owsiane (błyskawiczne)",
+      "shoppingCategory": "Zbożowe",
+      "gramsPerUnit": {
+        "Łyżka": 10.0
+      },
+      "usedInRecipes": [
+        "M16"
+      ]
+    },
+    {
+      "name": "Roszponka",
+      "shoppingCategory": "Owoce i warzywa",
+      "gramsPerUnit": {
+        "Garść": 25.0
+      },
+      "usedInRecipes": [
+        "D13",
+        "D16",
+        "D17",
+        "D18"
+      ]
+    },
+    {
+      "name": "Rukola",
+      "shoppingCategory": "Owoce i warzywa",
+      "gramsPerUnit": {
+        "Garść": 20.0
+      },
+      "usedInRecipes": [
+        "M02",
+        "M12",
+        "M17",
+        "M19"
+      ]
+    },
+    {
+      "name": "Ryż basmati",
+      "shoppingCategory": "Zbożowe",
+      "gramsPerUnit": {
+        "Łyżka": 15.0,
+        "Porcja": 50.0
+      },
+      "usedInRecipes": [
+        "D15",
+        "M04",
+        "M08"
+      ]
+    },
+    {
+      "name": "Ryż jaśminowy",
+      "shoppingCategory": "Zbożowe",
+      "gramsPerUnit": {
+        "Porcja": 50.0
+      },
+      "usedInRecipes": [
+        "M27"
+      ]
+    },
+    {
+      "name": "Rzodkiewka",
+      "shoppingCategory": "Owoce i warzywa",
+      "gramsPerUnit": {
+        "Sztuka": 15.0
+      },
+      "usedInRecipes": [
+        "M17",
+        "M26"
+      ]
+    },
+    {
+      "name": "Ser halloumi",
+      "shoppingCategory": "Nabiał",
+      "gramsPerUnit": {
+        "Plaster": {
+          "min": 20.0,
+          "max": 40.0,
+          "note": "różne wartości w przepisach"
+        }
+      },
+      "usedInRecipes": [
+        "D11",
+        "M02",
+        "M19"
+      ]
+    },
+    {
+      "name": "Ser, parmezan",
+      "shoppingCategory": "Nabiał",
+      "gramsPerUnit": {
+        "Łyżeczka": 4.0,
+        "Łyżka": 8.0
+      },
+      "usedInRecipes": [
+        "D17",
+        "D19",
+        "M24"
+      ]
+    },
+    {
+      "name": "Serek wiejski light",
+      "shoppingCategory": "Nabiał",
+      "gramsPerUnit": {
+        "Sztuka": 200.0,
+        "Opakowanie": 200.0
+      },
+      "usedInRecipes": [
+        "D05",
+        "D09",
+        "D11",
+        "D16",
+        "M26"
+      ]
+    },
+    {
+      "name": "Sezam, nasiona",
+      "shoppingCategory": "Orzechy i nasiona",
+      "gramsPerUnit": {
+        "Łyżka": 10.0
+      },
+      "usedInRecipes": [
+        "M08"
+      ]
+    },
+    {
+      "name": "Siemię lniane",
+      "shoppingCategory": "Orzechy i nasiona",
+      "gramsPerUnit": {
+        "Łyżka": 10.0
+      },
+      "usedInRecipes": [
+        "S01"
+      ]
+    },
+    {
+      "name": "Skyr naturalny, jogurt typu islandzkiego",
+      "shoppingCategory": "Nabiał",
+      "gramsPerUnit": {
+        "Sztuka": 150.0
+      },
+      "usedInRecipes": [
+        "M15"
+      ]
+    },
+    {
+      "name": "Skyr pitny naturalny",
+      "shoppingCategory": "Nabiał",
+      "gramsPerUnit": {
+        "Opakowanie": 330.0
+      },
+      "usedInRecipes": [
+        "S01"
+      ]
+    },
+    {
+      "name": "Skyr waniliowy",
+      "shoppingCategory": "Nabiał",
+      "gramsPerUnit": {
+        "Sztuka": 150.0,
+        "Opakowanie": 150.0
+      },
+      "usedInRecipes": [
+        "D06",
+        "D08",
+        "D09",
+        "M03",
+        "M09",
+        "M13",
+        "M16",
+        "M22",
+        "M25"
+      ]
+    },
+    {
+      "name": "Smoothie owocowe Solevita",
+      "shoppingCategory": "Napoje",
+      "gramsPerUnit": {
+        "Sztuka": 250.0
+      },
+      "usedInRecipes": [
+        "M20"
+      ]
+    },
+    {
+      "name": "Sok z cytryny",
+      "shoppingCategory": "Pozostałe",
+      "gramsPerUnit": {
+        "Łyżka": 6.0
+      },
+      "usedInRecipes": [
+        "M11"
+      ]
+    },
+    {
+      "name": "Sos sojowy",
+      "shoppingCategory": "Pozostałe",
+      "gramsPerUnit": {
+        "Łyżka": 10.0
+      },
+      "usedInRecipes": [
+        "M08",
+        "M11"
+      ]
+    },
+    {
+      "name": "Spód do pizzy Gusto Bello (Biedronka)",
+      "shoppingCategory": "Zbożowe",
+      "gramsPerUnit": {
+        "Opakowanie": 280.0
+      },
+      "usedInRecipes": [
+        "D17"
+      ]
+    },
+    {
+      "name": "Spód do pizzy Pinsa (Lidl/Biedronka)",
+      "shoppingCategory": "Zbożowe",
+      "gramsPerUnit": {
+        "Opakowanie": 230.0
+      },
+      "usedInRecipes": [
+        "M24"
+      ]
+    },
+    {
+      "name": "Suszone pomidory (w oleju z ziołami, odsączone)",
+      "shoppingCategory": "Owoce i warzywa",
+      "gramsPerUnit": {
+        "Sztuka": 15.0
+      },
+      "usedInRecipes": [
+        "M02"
+      ]
+    },
+    {
+      "name": "Szczypiorek",
+      "shoppingCategory": "Owoce i warzywa",
+      "gramsPerUnit": {
+        "Łyżeczka": 5.0,
+        "Łyżka": 5.0
+      },
+      "usedInRecipes": [
+        "D07",
+        "M05",
+        "M11",
+        "M21",
+        "M26"
+      ]
+    },
+    {
+      "name": "Szpinak",
+      "shoppingCategory": "Owoce i warzywa",
+      "gramsPerUnit": {
+        "Garść": 25.0
+      },
+      "usedInRecipes": [
+        "S04"
+      ]
+    },
+    {
+      "name": "Szynka z piersi kurczaka",
+      "shoppingCategory": "Mięso",
+      "gramsPerUnit": {
+        "Plaster": 15.0
+      },
+      "usedInRecipes": [
+        "M02",
+        "M12",
+        "M17"
+      ]
+    },
+    {
+      "name": "Sól biała",
+      "shoppingCategory": "Zioła i przyprawy",
+      "gramsPerUnit": {
+        "Szczypta": 1.0,
+        "Łyżeczka": 6.0
+      },
+      "usedInRecipes": [
+        "M04",
+        "M27"
+      ]
+    },
+    {
+      "name": "Taco (Taco Shells)",
+      "shoppingCategory": "Zbożowe",
+      "gramsPerUnit": {
+        "Sztuka": 12.0
+      },
+      "usedInRecipes": [
+        "D18"
+      ]
+    },
+    {
+      "name": "Tortilla pełnoziarnista",
+      "shoppingCategory": "Zbożowe",
+      "gramsPerUnit": {
+        "Sztuka": {
+          "min": 60.0,
+          "max": 61.0,
+          "note": "różne wartości w przepisach"
+        }
+      },
+      "usedInRecipes": [
+        "D16",
+        "M02",
+        "M12",
+        "M17"
+      ]
+    },
+    {
+      "name": "Truskawki, mrożone",
+      "shoppingCategory": "Owoce i warzywa",
+      "gramsPerUnit": {
+        "Szklanka": 100.0
+      },
+      "usedInRecipes": [
+        "S04"
+      ]
+    },
+    {
+      "name": "Twarożek - grani (Piątnica)",
+      "shoppingCategory": "Nabiał",
+      "gramsPerUnit": {
+        "Opakowanie": 150.0
+      },
+      "usedInRecipes": [
+        "M05"
+      ]
+    },
+    {
+      "name": "Warzywa na patelnię włoskie",
+      "shoppingCategory": "Owoce i warzywa",
+      "gramsPerUnit": {
+        "Opakowanie": 500.0
+      },
+      "usedInRecipes": [
+        "M18"
+      ]
+    },
+    {
+      "name": "Winogrona",
+      "shoppingCategory": "Owoce i warzywa",
+      "gramsPerUnit": {
+        "Garść": 70.0
+      },
+      "usedInRecipes": [
+        "D11",
+        "D12",
+        "D13"
+      ]
+    },
+    {
+      "name": "Wiórki kokosowe",
+      "shoppingCategory": "Orzechy i nasiona",
+      "gramsPerUnit": {
+        "Łyżeczka": 3.0
+      },
+      "usedInRecipes": [
+        "S03"
+      ]
+    },
+    {
+      "name": "Wiśnie bez pestek, mrożone",
+      "shoppingCategory": "Owoce i warzywa",
+      "gramsPerUnit": {
+        "Szklanka": 100.0
+      },
+      "usedInRecipes": [
+        "S02"
+      ]
+    },
+    {
+      "name": "Woda",
+      "shoppingCategory": "Pozostałe",
+      "gramsPerUnit": {
+        "Łyżka": 15.0
+      },
+      "usedInRecipes": [
+        "M08"
+      ]
+    },
+    {
+      "name": "Ziemniaki",
+      "shoppingCategory": "Owoce i warzywa",
+      "gramsPerUnit": {
+        "Sztuka": 70.0
+      },
+      "usedInRecipes": [
+        "M23"
+      ]
+    },
+    {
+      "name": "Łosoś wędzony na gorąco",
+      "shoppingCategory": "Ryby",
+      "gramsPerUnit": {
+        "Opakowanie": 125.0
+      },
+      "usedInRecipes": [
+        "M05"
+      ]
+    },
+    {
+      "name": "Śliwki",
+      "shoppingCategory": "Owoce i warzywa",
+      "gramsPerUnit": {
+        "Garść": 80.0
+      },
+      "usedInRecipes": [
+        "D02"
+      ]
+    }
+  ],
+  "substitutions": {
+    "info": "Lista wymienników z jadłospisu Dominika. Produkty w obrębie kategorii można wymieniać między sobą, zachowując podaną gramaturę.",
+    "groups": [
+      {
+        "category": "Zboża",
+        "items": [
+          "100 g dowolnej kaszy",
+          "100 g dowolnego ryżu",
+          "100 g dowolnego makaronu",
+          "100 g komosy ryżowej",
+          "400 g ziemniaków",
+          "400 g batatów"
+        ]
+      },
+      {
+        "category": "Płatki",
+        "items": [
+          "100 g płatków owsianych",
+          "100 g płatków jaglanych",
+          "100 g płatków ryżowych",
+          "100 g płatków gryczanych",
+          "100 g płatków kukurydzianych"
+        ]
+      },
+      {
+        "category": "Mięso chude",
+        "items": [
+          "100 g piersi z kurczaka",
+          "100 g piersi z indyka",
+          "100 g piersi z kaczki",
+          "100 g polędwicy wieprzowej",
+          "100 g polędwicy wołowej",
+          "100 g mięsa mielonego z indyka",
+          "100 g mięsa mielonego z piersi kurczaka",
+          "100 g krewetek",
+          "100 g chudej ryby (np. dorsz, mintaj, dorada, halibut)"
+        ]
+      },
+      {
+        "category": "Pieczywo",
+        "items": [
+          "120 g chleba żytniego",
+          "120 g chleba graham",
+          "120 g bułek grahamek",
+          "120 g bułek żytnich",
+          "80 g wafli ryżowych",
+          "80 g pieczywa chrupkiego"
+        ]
+      },
+      {
+        "category": "Ryby chude",
+        "items": [
+          "100 g dorsza",
+          "100 g mintaja",
+          "100 g dorady",
+          "100 g pstrąga",
+          "100 g sandacza",
+          "100 g halibuta",
+          "100 g morszczuka",
+          "100 g tuńczyka w wodzie",
+          "100 g tuńczyka w sosie własnym",
+          "50 g steka z tuńczyka"
+        ]
+      },
+      {
+        "category": "Ryby tłuste",
+        "items": [
+          "100 g łososia",
+          "100 g makreli wędzonej",
+          "100 g pstrąga tęczowego",
+          "lub: 100 g dowolnej chudej ryby + 10 ml tranu"
+        ]
+      },
+      {
+        "category": "Nabiał białkowy",
+        "items": [
+          "150 g serka wiejskiego light",
+          "125 g twarogu chudego",
+          "150 g skyru naturalnego",
+          "30 g odżywki białkowej",
+          "250 ml jogurtu proteinowego (Fasten / Mleczna Dolina)",
+          "lub: 100 g jogurtu naturalnego light + 15 g odżywki białkowej"
+        ]
+      },
+      {
+        "category": "Mleko",
+        "items": [
+          "Mleko 1,5%",
+          "Mleko 1,5% bez laktozy",
+          "Kefir",
+          "Maślanka",
+          "Dowolny napój roślinny (sojowy, ryżowy, migdałowy, kokosowy)"
+        ]
+      },
+      {
+        "category": "Ser / wędliny",
+        "items": [
+          "120 g mozzarelli light",
+          "180 g tofu",
+          "180 g szynki z piersi kurczaka",
+          "180 g polędwicy sopockiej",
+          "180 g innych wędlin (do 5 g tłuszczu)",
+          "60 g sera żółtego"
+        ]
+      },
+      {
+        "category": "Mięso półtłuste / tofu",
+        "items": [
+          "100 g udek z kurczaka",
+          "100 g chudego mięsa mielonego (5% tłuszczu)",
+          "100 g schabu surowego bez kości",
+          "100 g tofu wędzonego",
+          "100 g tofu naturalnego",
+          "100 g tofu z bazylią",
+          "50 g tempehu",
+          "100 g twarogu półtłustego",
+          "70 g tłustej ryby (np. łosoś, makrela, pstrąg tęczowy)"
+        ]
+      },
+      {
+        "category": "Oleje",
+        "items": [
+          "5 g oliwy z oliwek",
+          "5 g oleju rzepakowego",
+          "5 g oleju z awokado"
+        ]
+      },
+      {
+        "category": "Owoce",
+        "items": [
+          "100 g: arbuz, truskawki, melon, brzoskwinia, grejpfrut, jagody, jeżyny, agrest, nektarynka, śliwki, pomarańcza, morele, maliny, ananas, czereśnie, wiśnie, jabłko, mandarynki, porzeczki, borówki, gruszki, kiwi",
+          "60 g: mango, granat, banan, winogrona"
+        ],
+        "note": "30 g suszonych owoców = 30 g innych suszonych owoców lub 100 g owoców świeżych/mrożonych."
+      },
+      {
+        "category": "Orzechy i pestki",
+        "items": [
+          "30 g: laskowe, włoskie, ziemne, pekan, pistacje, brazylijskie, migdały, makadamia, nerkowce, masło orzechowe",
+          "35 g: pestki dyni, słonecznik łuskany, siemię lniane, sezam"
+        ]
+      },
+      {
+        "category": "Sojowe",
+        "items": [
+          "100 g granulatu sojowego",
+          "100 g kotletów sojowych",
+          "100 g krajanki sojowej",
+          "100 g jogurtu sojowego",
+          "200 g napoju sojowego"
+        ]
+      },
+      {
+        "category": "Strączki",
+        "items": [
+          "100 g suchych strączków",
+          "250 g soczewicy w zalewie",
+          "250 g ciecierzycy w zalewie",
+          "300 g fasoli białej w zalewie",
+          "400 g fasoli czerwonej w zalewie"
+        ]
+      },
+      {
+        "category": "Dodatki (pasty)",
+        "items": [
+          "100 g pesto z bazylii",
+          "100 g pesto z pomidorów",
+          "100 g hummusu",
+          "150 g pasty roślinnej",
+          "150 g smalczyku z fasoli",
+          "250 g guacamole"
+        ]
+      },
+      {
+        "category": "Warzywa",
+        "items": [
+          "100 g: cukinia, ogórek, kabaczek, pomidor, cykoria, kapusta kiszona, bakłażan, kalafior, dynia, brokuł, fasolka szparagowa, cebula, marchew, burak, jarmuż, papryka, rzodkiewka, szparagi, szpinak, rukola, roszponka, mix sałat"
+        ],
+        "note": "Wyjątek: strączki i ziemniaki/bataty - patrz osobne kategorie."
+      },
+      {
+        "category": "Sosy",
+        "items": [
+          "200 g passaty pomidorowej",
+          "200 g pomidorów w puszce",
+          "20 g ketchupu",
+          "20 g musztardy",
+          "20 g ajvaru",
+          "10 g dowolnej pasty Wawrzyniec"
+        ]
+      },
+      {
+        "category": "Oliwki / suszone pomidory",
+        "items": [
+          "50 g oliwek zielonych",
+          "50 g oliwek czarnych",
+          "50 g suszonych pomidorów (bez zalewy)",
+          "25 g suszonych pomidorów w oleju"
+        ]
+      },
+      {
+        "category": "Przyprawy",
+        "items": [
+          "Wszystkie przyprawy można stosować wymiennie. Unikaj dużych ilości soli."
+        ]
+      }
+    ]
+  }
+}
